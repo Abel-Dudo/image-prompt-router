@@ -1,0 +1,128 @@
+# style_specific — 风格族下的具体风格
+# 这是 Slot[4]，按 Slot[3] 的 style_family 分组。
+# 每组 5-8 个目前在生图圈最常用的风格。
+
+groups:
+
+  photorealistic:
+    - key: cinematic
+      label: 电影感 (Cinematic)
+      desc: 戏剧光、电影镜头、调色考究
+    - key: blade_runner_2049
+      label: 银翼杀手 2049 风
+      desc: 雾霾、橘黄、霓虹冷蓝
+    - key: wes_anderson
+      label: 韦斯·安德森风
+      desc: 对称构图、复古饱和、糖果色
+    - key: nat_geo
+      label: 国家地理纪实
+      desc: 自然光、人文记录、真实瞬间
+    - key: fashion_editorial
+      label: 时尚大片 (Vogue 风)
+      desc: 时装感、棚拍、强光影
+    - key: street_documentary
+      label: 街头纪实
+      desc: 35mm 胶片、城市感、真实
+    - key: film_grain_70s
+      label: 70s 胶片复古
+      desc: 颗粒感、褪色、Kodak 风
+
+  concept_illustration:
+    - key: artstation_trending
+      label: Artstation 主流概念
+      desc: 大型场景、电影感、技术过硬
+    - key: dieselpunk
+      label: 柴油朋克
+      desc: 蒸汽、金属、复古未来
+    - key: solarpunk
+      label: 太阳朋克
+      desc: 绿色生态、温暖、希望感未来
+    - key: mike_winkelmann
+      label: Beeple 数字超现实
+      desc: 巨物、末日感、霓虹废土
+    - key: greg_rutkowski
+      label: 史诗奇幻 (Greg Rutkowski 风)
+      desc: 油画质地、龙、骑士、戏剧光
+    - key: moebius
+      label: Moebius / 法式漫画风
+      desc: 线稿+淡彩、奇幻几何
+
+  anime_2d:
+    - key: ghibli
+      label: 吉卜力 (宫崎骏)
+      desc: 温暖、自然、童话感
+    - key: makoto_shinkai
+      label: 新海诚
+      desc: 强光晕、晚霞、青春感
+    - key: kyoto_animation
+      label: 京阿尼日常系
+      desc: 校园、温馨、细腻
+    - key: shonen_action
+      label: 少年战斗番
+      desc: 高对比、动感线条、爆发感
+    - key: 90s_retro_anime
+      label: 90 年代复古赛璐璐
+      desc: AKIRA / EVA 时代质感
+    - key: tezuka_classic
+      label: 手冢治虫古典
+      desc: 圆润、童趣、初代漫画感
+
+  cgi_3d:
+    - key: pixar
+      label: 皮克斯 / 迪士尼 3D
+      desc: 圆润、柔光、卡通真实感
+    - key: unreal_engine_5
+      label: UE5 影视级渲染
+      desc: 极致细节、Lumen 光照
+    - key: octane_studio
+      label: Octane / 工作室渲染
+      desc: 玻璃、金属、漂浮、超清
+    - key: stop_motion
+      label: 定格动画质感
+      desc: Laika、毛毡、手工感
+    - key: low_poly
+      label: 低多边形
+      desc: 几何、扁平多色、装饰风
+    - key: clay_render
+      label: 黏土质感
+      desc: 暖色、柔光、可爱风
+
+  artistic_painterly:
+    - key: oil_classical
+      label: 古典油画
+      desc: 伦勃朗光、深色调、人物厚重
+    - key: impressionist
+      label: 印象派
+      desc: 莫奈、笔触、光色至上
+    - key: watercolor
+      label: 水彩
+      desc: 透明、晕染、清新
+    - key: chinese_ink
+      label: 中国水墨
+      desc: 留白、写意、墨色层次
+    - key: ukiyoe
+      label: 浮世绘
+      desc: 平面、装饰线、传统色
+    - key: art_nouveau
+      label: 新艺术 (Mucha 风)
+      desc: 装饰花纹、长发女性、金线
+
+  graphic_design:
+    - key: swiss_international
+      label: Swiss / 国际主义
+      desc: 网格、Helvetica、极简
+    - key: bauhaus
+      label: 包豪斯
+      desc: 几何三原色、现代主义
+    - key: vaporwave
+      label: 蒸汽波
+      desc: 90s 复古、紫粉、希腊像素
+    - key: y2k
+      label: Y2K 千禧风
+      desc: 金属、果冻、彩虹、科技乐观
+    - key: brutalist
+      label: 平面新粗野主义
+      desc: 大字、单色、不修饰
+    - key: editorial_magazine
+      label: 杂志封面排版
+      desc: 大标题、轴对齐、克制

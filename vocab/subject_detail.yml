@@ -1,0 +1,106 @@
+# subject_detail — 题材的具体细分
+# 这是 Slot[2]，按 Slot[1] 的 subject_type 分组。
+# 每组 5-7 个主流方向，覆盖 80% 常见需求。
+# 如果用户已选 subject_type，agent 只展示对应组的选项；其它走 LLM 补充。
+
+groups:
+
+  portrait:
+    - key: realistic_person
+      label: 真实人物肖像
+      desc: 写真级真人，常规摄影感
+    - key: cyber_warrior
+      label: 赛博武士 / 未来战士
+      desc: 机甲、战术装、霓虹氛围
+    - key: ai_avatar
+      label: AI / 数字人形象
+      desc: 半透明、数据感、未来风
+    - key: fantasy_character
+      label: 奇幻角色
+      desc: 法师、精灵、龙裔、剑士
+    - key: anime_character
+      label: 动漫角色
+      desc: 二次元、JK、京阿尼风
+    - key: ethnic_portrait
+      label: 民族 / 复古肖像
+      desc: 传统服饰、复古胶片肖像
+    - key: child_portrait
+      label: 儿童肖像
+      desc: 自然、温暖、童趣感
+
+  scene:
+    - key: cyberpunk_city
+      label: 赛博朋克霓虹都市
+      desc: 雨夜、霓虹反光、密集都市
+    - key: futuristic_minimal
+      label: 极简未来乌托邦
+      desc: 白色、几何、空旷、洁净
+    - key: post_apocalyptic
+      label: 后启示录废土
+      desc: 沙漠、废墟、生锈金属
+    - key: space_station
+      label: 太空站 / 月球基地
+      desc: 失重感、星空背景、舱内细节
+    - key: data_space
+      label: 数据空间 / 赛博虚境
+      desc: 几何粒子、网格、抽象数字宇宙
+    - key: natural_landscape
+      label: 自然风景
+      desc: 山川、湖泊、森林、晨雾
+    - key: ancient_orient
+      label: 东方古典场景
+      desc: 山水、园林、长安、江南水乡
+    - key: cozy_interior
+      label: 温馨室内
+      desc: 咖啡馆、书房、起居室
+
+  product:
+    - key: tech_concept
+      label: 科技概念产品
+      desc: 未来硬件、悬浮、发光元件
+    - key: minimal_product
+      label: 极简商品视觉
+      desc: 单色背景、漂浮、商业摄影感
+    - key: liquid_object
+      label: 液态 / 材质张力物件
+      desc: 流体、玻璃、镜面、果冻感
+    - key: still_life
+      label: 静物组合
+      desc: 油画感静物、自然光、构图考究
+    - key: industrial_design
+      label: 工业设计渲染图
+      desc: 机械结构、技术爆炸图
+
+  concept:
+    - key: movie_poster
+      label: 电影海报感
+      desc: 多元素合成、戏剧性构图、有故事
+    - key: surreal_collage
+      label: 超现实拼贴
+      desc: 错位、漂浮、梦境感
+    - key: cover_art
+      label: 唱片 / 杂志封面
+      desc: 标志性、高识别度、留白考究
+    - key: editorial_illust
+      label: 编辑插画
+      desc: 报纸杂志栏目插图风
+    - key: storyboard_frame
+      label: 电影分镜帧
+      desc: 单帧叙事、电影语言
+
+  abstract:
+    - key: geometric_pattern
+      label: 几何图形
+      desc: 等距、对称、循环、矢量风
+    - key: particle_flow
+      label: 粒子流 / 数据流
+      desc: 光丝、粒子云、动态轨迹
+    - key: organic_texture
+      label: 有机纹理
+      desc: 流体、菌丝、生物膜、显微感
+    - key: typographic
+      label: 字形 / 排版艺术
+      desc: 大字 + 视觉，海报感
+    - key: glitch_art
+      label: 故障艺术
+      desc: 像素错位、扫描线、CRT 噪点

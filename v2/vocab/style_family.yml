@@ -1,0 +1,89 @@
+# style_family — 风格族 (v2)
+# Slot[11]，12 大风格族
+# evidence: 2y §3 / 1e §3 / 1c §3.8
+
+options:
+  - key: photorealistic
+    label: 写实摄影
+    desc: 真实感最强，最容易出片
+    keywords_en: [photorealistic, photography, dslr, real]
+    compatible_models: [flux2_pro, midjourney_v7, sd_3.5_large, sdxl_pony, seedream_4.5, gpt-image-2, recraft_v4, kolors]
+    default_image_type_prefix: photograph_of
+
+  - key: concept_illustration
+    label: 概念插画 (Artstation)
+    desc: 艺术感和细节兼顾，电影概念图风
+    keywords_en: [concept art, illustration, artstation, matte painting]
+    compatible_models: [midjourney_v7, sdxl_pony, sd_3.5_large, flux2_pro, seedream_4.5]
+    default_image_type_prefix: concept_art_of
+
+  - key: anime_2d
+    label: 动漫 / 赛璐璐
+    desc: 日漫、京阿尼、新海诚、Ghibli 范式
+    keywords_en: [anime, cel-shaded, ghibli, 2d animation]
+    compatible_models: [niji_v6, sdxl_pony, midjourney_v7, seedream_4.5]
+    default_image_type_prefix: anime_artwork_of
+
+  - key: cgi_3d
+    label: 3D CGI 渲染
+    desc: 游戏过场、Pixar、电影预告片质感
+    keywords_en: [3d render, cgi, octane, unreal engine]
+    compatible_models: [midjourney_v7, flux2_pro, sd_3.5_large, sdxl_pony]
+    default_image_type_prefix: 3d_render_of
+
+  - key: artistic_painterly
+    label: 艺术化绘画
+    desc: 油画、水彩、版画、工笔等手绘语言
+    keywords_en: [painting, oil, watercolor, ink, painterly]
+    compatible_models: [midjourney_v7, flux2_pro, sd_3.5_large, sdxl_pony, seedream_4.5]
+    default_image_type_prefix: painting_of
+
+  - key: graphic_design
+    label: 平面设计
+    desc: 海报、扁平化、矢量、装饰
+    keywords_en: [graphic, flat, vector, poster, decorative]
+    compatible_models: [recraft_v4, ideogram_v3, gpt-image-2, midjourney_v7, seedream_4.5]
+    default_image_type_prefix: graphic_design_of
+
+  - key: editorial_web
+    label: 编辑 / Web 风
+    desc: 杂志编辑设计、Swiss 网格、scrollytelling、bento、玻璃拟态、新粗野
+    keywords_en: [editorial design, web layout, magazine, bento, swiss grid]
+    compatible_models: [recraft_v4, ideogram_v3, gpt-image-2, midjourney_v7]
+    default_image_type_prefix: editorial_layout_of
+
+  - key: cinematic_film
+    label: 电影感
+    desc: 戏剧光、电影镜头、anamorphic 调色、导演风格
+    keywords_en: [cinematic, film still, anamorphic, color graded]
+    compatible_models: [midjourney_v7, flux2_pro, seedream_4.5, sd_3.5_large]
+    default_image_type_prefix: film_still_of
+
+  - key: chinese_traditional
+    label: 中国传统 / 国风
+    desc: 工笔 / 水墨 / 青绿山水 / 敦煌 / 唐卡 / 国潮 / 新中式
+    keywords_en: [Chinese traditional art, gongbi, ink wash, qinglv shanshui]
+    keywords_zh: [国风, 中式, 古风]
+    compatible_models: [seedream_4.5, kolors, midjourney_v7, sd_3.5_large]
+    default_image_type_prefix: chinese_painting_of
+
+  - key: retro_futurism
+    label: 复古未来主义
+    desc: vaporwave / Y2K / atompunk / lo-fi
+    keywords_en: [retro futurism, vaporwave, Y2K, atompunk]
+    compatible_models: [midjourney_v7, sdxl_pony, sd_3.5_large, flux2_pro]
+    default_image_type_prefix: retro_futurist_artwork_of
+
+  - key: stylized_render
+    label: 风格化 3D / 手作质感
+    desc: clay / origami / LEGO / felt / claymation / Q版
+    keywords_en: [stylized render, clay, origami, lego, felt]
+    compatible_models: [midjourney_v7, flux2_pro, seedream_4.5, gpt-image-2]
+    default_image_type_prefix: stylized_render_of
+
+  - key: infographic_diagrammatic
+    label: 信息图 / 图表式
+    desc: 流程图、解剖图、知识科普、数据可视
+    keywords_en: [infographic, diagrammatic, technical chart]
+    compatible_models: [recraft_v4, ideogram_v3, gpt-image-2, seedream_4.5]
+    default_image_type_prefix: infographic_of

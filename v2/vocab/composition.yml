@@ -1,0 +1,35 @@
+# 构图词库（25 项 / 3 大组：framing × angle × 法则）
+# evidence: 2y §7 / 1b §6.1 MJ Camera.md / 1c §3.5
+
+groups:
+  framing:
+    - {key: extreme_close_up, label: 极特写, desc: 仅拍局部如眼睛、嘴唇, keywords_en: [extreme close-up, ECU, macro detail], best_for: [portrait_photo, product_shot]}
+    - {key: close_up, label: 特写, desc: 头部或主体局部特写, keywords_en: [close-up shot, CU, close-up portrait], best_for: [portrait_photo]}
+    - {key: medium_close_up, label: 中近景, desc: 头肩+胸像, keywords_en: [medium close-up, MCU, head-and-shoulders], best_for: [portrait_photo, character_design]}
+    - {key: medium_shot, label: 中景, desc: 腰部以上, keywords_en: [medium shot, MS, waist-up shot], best_for: [portrait_photo, anime_artwork]}
+    - {key: cowboy_shot, label: 牛仔景, desc: 大腿中部以上的西部片标准景别, keywords_en: [cowboy shot, mid-thigh shot], best_for: [character_design, scene_concept]}
+    - {key: full_body, label: 全身, desc: 完整人物全身, keywords_en: [full body shot, full-length portrait], best_for: [character_design, fashion_apparel]}
+    - {key: long_shot, label: 远景, desc: 主体小、环境大, keywords_en: [long shot, LS, full shot with environment], best_for: [scene_concept]}
+    - {key: wide_shot, label: 广角景, desc: 大场景广角覆盖, keywords_en: [wide shot, WS, wide angle composition], best_for: [scene_concept, architecture_render]}
+    - {key: establishing_shot, label: 建立镜头, desc: 开篇式的环境概览, keywords_en: [establishing shot, scene-setting wide shot], best_for: [scene_concept, architecture_render]}
+    - {key: extreme_long_shot, label: 超远景, desc: 主体极小, keywords_en: [extreme long shot, ELS, epic scale wide shot], best_for: [scene_concept, architecture_render]}
+
+  angle:
+    - {key: eye_level, label: 平视, desc: 与主体视线平齐, keywords_en: [eye-level shot, neutral angle], best_for: [portrait_photo, character_design]}
+    - {key: low_angle, label: 低角度仰拍, desc: 由下往上拍主体显高大, keywords_en: [low-angle shot, looking up, hero angle], best_for: [character_design, architecture_render]}
+    - {key: high_angle, label: 高角度俯拍, desc: 由上往下拍主体显弱小, keywords_en: [high-angle shot, looking down], best_for: [scene_concept, portrait_photo]}
+    - {key: birds_eye, label: 鸟瞰, desc: 极高俯视, keywords_en: ["bird's eye view", top-down aerial view], best_for: [scene_concept, architecture_render, infographic]}
+    - {key: worms_eye, label: 虫视, desc: 极低仰视, keywords_en: ["worm's eye view", ground-level looking up], best_for: [architecture_render, character_design]}
+    - {key: dutch_angle, label: 倾斜镜头, desc: 倾斜的紧张戏剧角度, keywords_en: [dutch angle, tilted camera, canted angle], best_for: [scene_concept, anime_artwork]}
+    - {key: over_shoulder, label: 过肩, desc: 越过角色肩膀的视角, keywords_en: [over-the-shoulder shot, OTS], best_for: [scene_concept, illustration_general]}
+    - {key: pov_first_person, label: 第一人称视角, desc: 主观镜头, keywords_en: [POV shot, first-person view], best_for: [scene_concept, ui_screenshot]}
+    - {key: overhead_flat_lay, label: 平铺俯拍, desc: 90 度正俯, keywords_en: [overhead flat lay, top-down flat lay], best_for: [product_shot, social_cover]}
+
+  rule:
+    - {key: rule_of_thirds, label: 三分法, desc: 主体放在 1/3 交点, keywords_en: [rule of thirds composition], best_for: [portrait_photo, scene_concept, social_cover]}
+    - {key: centered_symmetrical, label: 中心对称, desc: 主体居中左右对称, keywords_en: [centered symmetrical composition, center-framed], best_for: [poster_typography, logo_brand, architecture_render]}
+    - {key: leading_lines, label: 引导线, desc: 利用线条引导视线到主体, keywords_en: [leading lines composition], best_for: [scene_concept, architecture_render]}
+    - {key: negative_space, label: 负空间, desc: 大面积留白主体集中, keywords_en: [negative space composition, large overexposed white space], best_for: [poster_typography, product_shot, social_cover]}
+    - {key: frame_within_frame, label: 框中框, desc: 利用门窗镜框作为内框, keywords_en: [frame within a frame composition], best_for: [scene_concept, architecture_render]}
+    - {key: knolling, label: 知识平摆, desc: 物品平行整齐铺陈, keywords_en: [knolling composition, neatly arranged flat lay], best_for: [product_shot, infographic]}
+    - {key: split_screen, label: 分屏, desc: 画面对半切分对比, keywords_en: [split screen composition, diptych layout], best_for: [poster_typography, social_cover]}

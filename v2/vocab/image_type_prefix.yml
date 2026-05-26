@@ -1,0 +1,102 @@
+# 图像类型前缀词库（12 项）
+# 1b §8.5：前 3 个词决定渲染路径（"a cinematic photo of" / "line art drawing of" / "concept art of" / "3d render of"）
+# 在 prompt 拼装时作为最前缀；与 style_family 联动
+
+options:
+  - key: cinematic_photo
+    label: 电影感写实照片
+    desc: 电影感、摄影质感的写实图像
+    prefix_en: "a cinematic photo of"
+    typical_family: photorealistic
+    keywords_en: [cinematic photo, cinematic still]
+    evidence: 1b §8.5 / 1a §9.A.2
+
+  - key: portrait_photograph
+    label: 人像摄影
+    desc: 摄影棚或纪实风格的人像
+    prefix_en: "a portrait photograph of"
+    typical_family: photorealistic
+    keywords_en: [portrait photograph, portrait photo]
+    evidence: 1b §8.5 / 1c §3.1
+
+  - key: dslr_food_photograph
+    label: 美食摄影
+    desc: 高质感美食单反摄影
+    prefix_en: "a DSLR food photograph of"
+    typical_family: photorealistic
+    keywords_en: [DSLR food photograph, food photography]
+    evidence: sd-akashic §J / 1e §2.3
+
+  - key: line_art_drawing
+    label: 线稿
+    desc: 黑白线条画
+    prefix_en: "line art drawing of"
+    typical_family: artistic_painterly
+    keywords_en: [line art drawing, clean line art]
+    evidence: 1b §8.5 / MJ Drawing_and_Art_Mediums
+
+  - key: concept_art
+    label: 概念艺术
+    desc: 游戏 / 电影概念美术
+    prefix_en: "concept art of"
+    typical_family: concept_illustration
+    keywords_en: [concept art, key art]
+    evidence: 1b §8.5 / 1c §4 concept 14%
+
+  - key: 3d_render
+    label: 3D 渲染
+    desc: CGI/3D 写实或风格化渲染
+    prefix_en: "3d render of"
+    typical_family: cgi_3d
+    keywords_en: [3d render, octane render, blender render]
+    evidence: 1b §8.5 / 1c §5 13%
+
+  - key: digital_illustration
+    label: 数字插画
+    desc: 数位绘制的现代插画
+    prefix_en: "digital illustration of"
+    typical_family: artistic_painterly
+    keywords_en: [digital illustration, digital painting]
+    evidence: 1b §1.2 Illustration 47
+
+  - key: oil_painting
+    label: 油画
+    desc: 油画质感传统绘画
+    prefix_en: "oil painting of"
+    typical_family: artistic_painterly
+    keywords_en: [oil painting, classical oil painting]
+    evidence: MJ Drawing_and_Art_Mediums
+
+  - key: watercolor
+    label: 水彩
+    desc: 透明水彩质感
+    prefix_en: "watercolor painting of"
+    typical_family: artistic_painterly
+    keywords_en: [watercolor painting, watercolor illustration]
+    evidence: MJ Drawing_and_Art_Mediums
+
+  - key: anime_artwork
+    label: 二次元
+    desc: 动漫风格画面
+    prefix_en: "anime artwork of"
+    typical_family: anime_2d
+    keywords_en: [anime artwork, anime key visual]
+    evidence: 1a §3 Niji / 1c §5
+
+  - key: typography_poster
+    label: 排版海报
+    desc: 以文字为主体的海报
+    prefix_en: "typography poster of"
+    typical_family: graphic_design
+    keywords_en: [typography poster, typographic poster design]
+    recommended_model: ideogram_v3
+    evidence: 1b §1.2 Posters 73
+
+  - key: vector_illustration
+    label: 矢量插画
+    desc: 扁平矢量风格插画 / Logo
+    prefix_en: "flat vector illustration of"
+    typical_family: graphic_design
+    keywords_en: [flat vector illustration, vector design]
+    recommended_model: recraft_v4
+    evidence: 1d Recraft V4 vector_native

@@ -1,0 +1,167 @@
+# models.yml — 生图模型特征矩阵
+#
+# 每个特征 1-5 分。在收敛阶段，agent 把已填 slot 转成"需求向量"，
+# 与每个模型的特征向量做匹配（点积 / 余弦），取 top-3 推荐。
+#
+# 特征定义：
+#   photoreal     写实摄影质感
+#   artistic      艺术化、风格化、插画感
+#   chinese_lang  中文长描述的理解能力
+#   long_prompt   长 prompt（>200 词）的稳定度
+#   consistency   多次出图一致性、复杂场景细节
+#   text_render   图中渲染文字的能力
+#   anime_2d      动漫 / 赛璐璐风格
+#   lora_control  社区/LoRA/精细控制能力
+
+models:
+  - key: flux_pro
+    label: Flux Pro 1.1
+    vendor: Black Forest Labs
+    notes: 写实+复杂构图当前最强，prompt 跟随好
+    scores:
+      photoreal: 5
+      artistic: 4
+      chinese_lang: 3
+      long_prompt: 5
+      consistency: 5
+      text_render: 4
+      anime_2d: 3
+      lora_control: 2
+
+  - key: flux_dev
+    label: Flux Dev (开源)
+    vendor: Black Forest Labs
+    notes: 本地可跑、社区 LoRA 多
+    scores:
+      photoreal: 4
+      artistic: 4
+      chinese_lang: 3
+      long_prompt: 4
+      consistency: 4
+      text_render: 3
+      anime_2d: 4
+      lora_control: 5
+
+  - key: midjourney_v6
+    label: Midjourney v6.1
+    vendor: Midjourney
+    notes: 美学最强，构图大胆
+    scores:
+      photoreal: 4
+      artistic: 5
+      chinese_lang: 2
+      long_prompt: 3
+      consistency: 3
+      text_render: 3
+      anime_2d: 4
+      lora_control: 1
+
+  - key: jimeng_3
+    label: 即梦 3.0
+    vendor: 字节
+    notes: 中文语义最强，国内体验顺
+    scores:
+      photoreal: 4
+      artistic: 4
+      chinese_lang: 5
+      long_prompt: 4
+      consistency: 4
+      text_render: 4
+      anime_2d: 4
+      lora_control: 2
+
+  - key: kling_image
+    label: 可灵图像
+    vendor: 快手
+    notes: 中文场景、人像、东方美学
+    scores:
+      photoreal: 4
+      artistic: 4
+      chinese_lang: 5
+      long_prompt: 3
+      consistency: 3
+      text_render: 3
+      anime_2d: 3
+      lora_control: 1
+
+  - key: sdxl_lora
+    label: SDXL + 社区 LoRA
+    vendor: Stability AI / 社区
+    notes: 自由度最高、控制最细，但配置门槛高
+    scores:
+      photoreal: 4
+      artistic: 4
+      chinese_lang: 2
+      long_prompt: 3
+      consistency: 4
+      text_render: 2
+      anime_2d: 5
+      lora_control: 5
+
+  - key: ideogram_v2
+    label: Ideogram v2
+    vendor: Ideogram
+    notes: 文字渲染最强，海报/Logo 神器
+    scores:
+      photoreal: 3
+      artistic: 4
+      chinese_lang: 3
+      long_prompt: 4
+      consistency: 4
+      text_render: 5
+      anime_2d: 3
+      lora_control: 1
+
+  - key: recraft_v3
+    label: Recraft V3
+    vendor: Recraft
+    notes: 矢量/平面/品牌设计向，风格干净
+    scores:
+      photoreal: 3
+      artistic: 4
+      chinese_lang: 3
+      long_prompt: 3
+      consistency: 4
+      text_render: 5
+      anime_2d: 3
+      lora_control: 2
+
+  - key: niji_v6
+    label: Niji Journey v6
+    vendor: Midjourney / Spellbrush
+    notes: MJ 的二次元分支，动漫顶级
+    scores:
+      photoreal: 2
+      artistic: 5
+      chinese_lang: 2
+      long_prompt: 3
+      consistency: 4
+      text_render: 2
+      anime_2d: 5
+      lora_control: 1
+
+# slot → 特征加权规则
+# 收敛时，agent 用以下规则把已填 slot 折算成"需求向量"：
+slot_to_features:
+  style_family:
+    photorealistic:       {photoreal: 3}
+    concept_illustration: {artistic: 2}
+    anime_2d:             {anime_2d: 3, artistic: 2}
+    cgi_3d:               {photoreal: 2, consistency: 2}
+    artistic_painterly:   {artistic: 3}
+    graphic_design:       {text_render: 2, artistic: 1}
+
+  # 用户输入语言为中文（user_intent 含中文）会自动 +chinese_lang:2
+  language_zh: {chinese_lang: 2}
+
+  # 多元素合成、概念叙事、复杂场景 → 加权 long_prompt + consistency
+  subject_type:
+    concept: {long_prompt: 2, consistency: 1}
+    scene:   {consistency: 1}
+    product: {photoreal: 1}
+
+  # 用户填了 artist_ref → 强需求 artistic
+  artist_ref_present: {artistic: 2}
+
+  # 用户填了 medium 含 typography/poster → 强需求 text_render
+  medium_typographic: {text_render: 3}

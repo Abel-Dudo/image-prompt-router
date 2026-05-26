@@ -1,0 +1,84 @@
+# holiday — 中国传统节庆（中文专属）
+# Slot[17]。8 项主要节庆
+# evidence: 2y §14 / 1e §2.3, §7
+
+options:
+  - key: chunjie_spring_festival
+    label: 春节
+    date: "农历正月初一"
+    core_elements: [灯笼, 福字, 春联, 红包, 鞭炮, 烟花, 年画, 舞龙, 舞狮, 财神]
+    typical_color_palette: [中国红, 金色, 暖黄]
+    typical_aspect_ratio: ["3:4", "9:16", "2.35:1", "1:1"]
+    food: [年夜饭, 饺子, 年糕, 八宝饭]
+    keywords_zh: [春节, 新年, 过年, 除夕]
+    keywords_en: [Chinese New Year, Spring Festival, lunar new year, CNY]
+
+  - key: yuanxiao_lantern_festival
+    label: 元宵节
+    date: "农历正月十五"
+    core_elements: [汤圆, 灯会, 花灯, 灯谜, 龙灯]
+    typical_color_palette: [暖橙, 中国红, 金黄]
+    typical_aspect_ratio: ["3:4", "9:16", "1:1"]
+    food: [汤圆, 元宵]
+    keywords_zh: [元宵, 元宵节, 灯节]
+    keywords_en: [Lantern Festival, Yuanxiao]
+
+  - key: qingming_tomb_sweeping
+    label: 清明节
+    date: "公历 4 月 5 日前后"
+    core_elements: [青团, 杨柳枝, 雨幕, 纸鸢, 踏青]
+    typical_color_palette: [青绿, 烟雨灰, 嫩柳色]
+    typical_aspect_ratio: ["3:4", "9:16"]
+    food: [青团, 子推馍]
+    keywords_zh: [清明, 清明节, 踏青]
+    keywords_en: [Qingming Festival, Tomb Sweeping Day]
+
+  - key: duanwu_dragon_boat
+    label: 端午节
+    date: "农历五月初五"
+    core_elements: [龙舟, 粽子, 艾草, 菖蒲, 五彩丝线, 香囊]
+    typical_color_palette: [青绿, 朱红, 黛黑]
+    typical_aspect_ratio: ["3:4", "9:16", "16:9"]
+    food: [粽子, 咸鸭蛋, 雄黄酒]
+    keywords_zh: [端午, 端午节, 龙舟节]
+    keywords_en: [Dragon Boat Festival, Duanwu]
+
+  - key: qixi_chinese_valentines
+    label: 七夕
+    date: "农历七月初七"
+    core_elements: [鹊桥, 牛郎, 织女, 银河, 喜鹊, 织女星]
+    typical_color_palette: [深蓝紫, 星银, 桃粉]
+    typical_aspect_ratio: ["3:4", "9:16", "1:1"]
+    food: [巧果]
+    keywords_zh: [七夕, 七夕节, 中国情人节]
+    keywords_en: [Qixi Festival, Chinese Valentine's Day, Double Seventh]
+
+  - key: zhongqiu_mid_autumn
+    label: 中秋节
+    date: "农历八月十五"
+    core_elements: [月饼, 嫦娥, 玉兔, 桂花, 满月, 灯笼, 月宫]
+    typical_color_palette: [深蓝, 金黄, 桂花色, 月白]
+    typical_aspect_ratio: ["3:4", "9:16", "2.35:1", "1:1"]
+    food: [月饼, 桂花酒, 柚子]
+    keywords_zh: [中秋, 中秋节, 团圆节]
+    keywords_en: [Mid-Autumn Festival, mooncake festival, Zhongqiu]
+
+  - key: chongyang_double_ninth
+    label: 重阳节
+    date: "农历九月初九"
+    core_elements: [菊花, 茱萸, 登高, 老人]
+    typical_color_palette: [秋黄, 菊金, 茱萸红]
+    typical_aspect_ratio: ["3:4", "9:16"]
+    food: [重阳糕, 菊花酒]
+    keywords_zh: [重阳, 重阳节, 老人节]
+    keywords_en: [Chongyang Festival, Double Ninth]
+
+  - key: laba_festival
+    label: 腊八节
+    date: "农历腊月初八"
+    core_elements: [腊八粥, 腊八蒜, 冬日炊烟, 暖炉]
+    typical_color_palette: [暖棕, 米黄, 雪白]
+    typical_aspect_ratio: ["3:4", "1:1"]
+    food: [腊八粥, 腊八蒜]
+    keywords_zh: [腊八, 腊八节]
+    keywords_en: [Laba Festival, Laba porridge day]

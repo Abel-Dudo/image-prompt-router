@@ -1,0 +1,82 @@
+# subject_type — 题材大类 (v2)
+# Slot[1]，13 项 = v1 5 项 + 新增 8 项任务/题材类型。
+# evidence: 2y §1 / 1b §1.2 freestylefly / 1c §4 / 1e §1.4
+
+options:
+  - key: portrait
+    label: 人物 / 角色
+    desc: 真人、半身像、特写、角色概念图
+    keywords_en: [person, portrait, character, figure, headshot]
+    recommended_task_types: [portrait_photo, character_design]
+
+  - key: scene
+    label: 场景 / 环境
+    desc: 都市、自然、室内、未来空间、风景
+    keywords_en: [scene, landscape, environment, cityscape, interior, vista]
+    recommended_task_types: [scene_concept, architecture_render]
+
+  - key: product
+    label: 产品 / 物件
+    desc: 商品视觉、概念硬件、静物、装置
+    keywords_en: [product, object, still life, hardware, commercial]
+    recommended_task_types: [product_shot]
+
+  - key: concept
+    label: 概念 / 叙事
+    desc: 海报感、有故事的画面、电影分镜、合成构图
+    keywords_en: [conceptual, narrative, composite, key visual]
+    recommended_task_types: [scene_concept, illustration_general]
+
+  - key: abstract
+    label: 抽象 / 图形
+    desc: 几何、粒子、数据可视、纹理、纯视觉
+    keywords_en: [abstract, geometric, generative, texture, non-representational]
+    recommended_task_types: [illustration_general]
+
+  - key: poster
+    label: 海报 / 排版视觉
+    desc: 主标题 + 视觉元素 + 品牌色，含商业海报、电影海报、节庆海报
+    keywords_en: [poster, key visual, typography poster, conceptual poster]
+    recommended_task_types: [poster_typography, social_cover]
+
+  - key: infographic
+    label: 信息图 / 图表
+    desc: 数据可视化、流程图、知识科普、统计图表
+    keywords_en: [infographic, data visualization, chart, diagram, knowledge graphic]
+    recommended_task_types: [infographic]
+
+  - key: ui_screenshot
+    label: UI 界面截图
+    desc: App 界面、网页截图、车机/手表/电视 UI、liquid glass 现代设计
+    keywords_en: [UI screenshot, app interface, web page, mobile UI, dashboard]
+    recommended_task_types: [ui_screenshot]
+
+  - key: logo_brand
+    label: Logo / 品牌视觉
+    desc: 矢量 logo、品牌识别、徽章、字标
+    keywords_en: [logo, brand mark, vector emblem, monogram, wordmark]
+    recommended_task_types: [logo_brand]
+
+  - key: architecture_spaces
+    label: 建筑 / 空间
+    desc: 建筑外观、室内空间、Archviz、城市规划渲染
+    keywords_en: [architecture, interior space, archviz, building exterior, spatial design]
+    recommended_task_types: [architecture_render]
+
+  - key: illustration_general
+    label: 通用插画
+    desc: 编辑插画、绘本、社论插图、儿童插画
+    keywords_en: [illustration, editorial illustration, picture book, illustrated art]
+    recommended_task_types: [illustration_general]
+
+  - key: food_culinary
+    label: 美食 / 餐饮
+    desc: 商业美食摄影、料理写真、饮品视觉、菜单图
+    keywords_en: [food photography, culinary still life, dish portrait, drink shot]
+    recommended_task_types: [product_shot, social_cover]
+
+  - key: fashion_apparel
+    label: 时尚 / 服饰
+    desc: 时装大片、模特造型、服饰平铺、look book
+    keywords_en: [fashion editorial, apparel shot, lookbook, fashion flatlay, model styling]
+    recommended_task_types: [portrait_photo, product_shot]

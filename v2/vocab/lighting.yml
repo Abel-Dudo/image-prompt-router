@@ -1,0 +1,195 @@
+# 光线词库（30 项 / 6 功能分组）
+# evidence: 2y §5 / 1b §6.2 7 功能分组 / 1c §3.4 / sd-akashic 7 强响应词
+# sd-akashic 7 强响应词标注 strong_response: true
+
+groups:
+  time_of_day:
+    - key: golden_hour
+      label: 黄金时刻
+      desc: 日落前 1 小时柔和暖光
+      keywords_en: [golden hour, warm sunset light, low golden sunlight]
+      strong_response: true
+      best_for: [portrait_photo, scene_concept, social_cover]
+
+    - key: blue_hour
+      label: 蓝色时刻
+      desc: 日落后到天黑的冷蓝调
+      keywords_en: [blue hour, twilight blue light, post-sunset glow]
+      best_for: [scene_concept, architecture_render]
+
+    - key: magic_hour
+      label: 魔法时刻
+      desc: 黄金+蓝色时刻交叠的紫粉过渡光
+      keywords_en: [magic hour, dawn glow, dusk magic light]
+      best_for: [scene_concept, portrait_photo]
+
+    - key: overcast_diffuse
+      label: 阴天柔光
+      desc: 阴天云层散射的均匀软光
+      keywords_en: [overcast diffused light, soft cloudy light]
+      best_for: [portrait_photo, product_shot]
+
+    - key: midday_harsh_sun
+      label: 正午硬光
+      desc: 正午直射日光，强阴影
+      keywords_en: [midday harsh sun, direct overhead sunlight, hard shadows]
+      best_for: [scene_concept, fashion_apparel]
+
+  sculptural_portrait:
+    - key: rembrandt_lighting
+      label: 伦勃朗光
+      desc: 鼻侧三角光的人像经典布光
+      keywords_en: [Rembrandt lighting, classical portrait lighting]
+      best_for: [portrait_photo, character_design]
+
+    - key: split_lighting
+      label: 分割光
+      desc: 一半亮一半暗的戏剧人像光
+      keywords_en: [split lighting, half-shadow portrait lighting]
+      best_for: [portrait_photo]
+
+    - key: loop_lighting
+      label: 环形光
+      desc: 鼻翼下小阴影的柔和人像光
+      keywords_en: [loop lighting, soft portrait lighting]
+      best_for: [portrait_photo]
+
+    - key: butterfly_lighting
+      label: 蝴蝶光
+      desc: 正面下方阴影呈蝶形，时尚感
+      keywords_en: [butterfly lighting, paramount lighting, glamour lighting]
+      best_for: [portrait_photo, fashion_apparel]
+
+    - key: clamshell_lighting
+      label: 蚌壳光
+      desc: 上下双柔光，磨皮般的美容光
+      keywords_en: [clamshell lighting, beauty lighting, double softbox]
+      best_for: [portrait_photo, product_shot]
+
+    - key: broad_short_lighting
+      label: 宽光/窄光
+      desc: 宽脸或窄脸照亮的塑形布光
+      keywords_en: [broad lighting, short lighting, sculpted portrait]
+      best_for: [portrait_photo]
+
+  source_direction:
+    - key: rim_light
+      label: 轮廓光
+      desc: 主体边缘的金线轮廓
+      keywords_en: [rim light, edge lighting, hair light]
+      strong_response: true
+      best_for: [portrait_photo, anime_artwork, character_design]
+
+    - key: backlight
+      label: 逆光
+      desc: 光源在主体背后形成剪影或半透
+      keywords_en: [backlight, backlit silhouette, contre-jour]
+      best_for: [scene_concept, portrait_photo]
+
+    - key: side_light
+      label: 侧光
+      desc: 90 度侧向硬光，强立体
+      keywords_en: [side light, hard side lighting]
+      best_for: [portrait_photo, scene_concept]
+
+    - key: top_down_lighting
+      label: 顶光
+      desc: 正上方光源
+      keywords_en: [top-down lighting, overhead light]
+      best_for: [product_shot, scene_concept]
+
+  volumetric_atmosphere:
+    - key: volumetric_lighting
+      label: 体积光
+      desc: 空气中可见的光柱光雾
+      keywords_en: [volumetric lighting, light rays through fog]
+      strong_response: true
+      best_for: [scene_concept, architecture_render]
+
+    - key: god_rays
+      label: 神光
+      desc: 云层或缝隙穿透的强光柱
+      keywords_en: [god rays, sun rays, crepuscular rays]
+      strong_response: true
+      best_for: [scene_concept, architecture_render]
+
+    - key: anamorphic_lens_flare
+      label: 变形镜头光晕
+      desc: 横向蓝色长条光斑
+      keywords_en: [anamorphic lens flare, horizontal blue lens flare]
+      best_for: [portrait_photo, scene_concept]
+
+    - key: haze_atmosphere
+      label: 大气雾感
+      desc: 空气感的薄雾朦胧
+      keywords_en: [atmospheric haze, cinematic haze, foggy atmosphere]
+      best_for: [scene_concept, portrait_photo]
+
+    - key: caustics
+      label: 焦散
+      desc: 水面或玻璃折射的光纹
+      keywords_en: [caustics, water caustics, refracted light patterns]
+      best_for: [scene_concept, product_shot]
+
+  natural_artificial:
+    - key: studio_softbox
+      label: 影棚柔光箱
+      desc: 棚拍标准柔光
+      keywords_en: [studio softbox lighting, soft studio light]
+      strong_response: true
+      best_for: [portrait_photo, product_shot]
+
+    - key: neon_practical
+      label: 霓虹实景光
+      desc: 街景霓虹招牌的彩色实用光
+      keywords_en: [neon practical lights, neon glow, neon-lit street]
+      best_for: [scene_concept, portrait_photo]
+
+    - key: candle_torch
+      label: 烛光火把
+      desc: 暖橙的低色温摇曳光
+      keywords_en: [candlelight, torchlight, flickering warm light]
+      best_for: [portrait_photo, scene_concept]
+
+    - key: moonlight
+      label: 月光
+      desc: 冷蓝色的夜间月光
+      keywords_en: [moonlight, cool blue moonlight, lunar glow]
+      best_for: [scene_concept, portrait_photo]
+
+    - key: high_key
+      label: 高调
+      desc: 高亮度低对比的明亮整体
+      keywords_en: [high-key lighting, bright high-key]
+      best_for: [poster_typography, product_shot, social_cover]
+
+    - key: low_key
+      label: 低调
+      desc: 大面积阴影 + 局部光
+      keywords_en: [low-key lighting, dark dramatic lighting]
+      best_for: [portrait_photo, scene_concept]
+
+    - key: chiaroscuro
+      label: 明暗对照
+      desc: 古典油画式高反差
+      keywords_en: [chiaroscuro lighting, baroque lighting, tenebrism]
+      best_for: [portrait_photo, illustration_general]
+
+  digital_postprocessing:
+    - key: hdri_global_illumination
+      label: HDRI 全局光照
+      desc: 3D 全局环境光照
+      keywords_en: [HDRI lighting, global illumination, GI rendering]
+      best_for: [architecture_render, scene_concept]
+
+    - key: ray_tracing
+      label: 光线追踪
+      desc: 物理精准的反射/折射
+      keywords_en: [ray tracing, path tracing, physically based rendering]
+      best_for: [architecture_render, scene_concept, product_shot]
+
+    - key: lifted_shadows_overexposed
+      label: 过曝抬高阴影
+      desc: 1-2 级过曝、抬高黑位的胶片美学
+      keywords_en: [overexposed by 1-2 stops, lifted shadows, desaturated palette]
+      best_for: [portrait_photo, social_cover]

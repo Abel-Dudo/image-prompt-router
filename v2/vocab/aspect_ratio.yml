@@ -1,0 +1,99 @@
+# 长宽比/尺寸词库
+# evidence: 2y §16 / 1b §4.2 / 1c §3 / 1d 各模型 size / 1e §2.5 中文社媒规约
+
+options:
+  - key: square_1_1
+    label: "1:1 方形"
+    ratio: "1:1"
+    desc: 通用方形 / IG / 头像 / 小红书 tile
+    use_cases: [小红书 tile, 头像, Instagram post, 产品白底]
+    typical_pixels: "1024x1024"
+    supported_models: [all]
+    mj_param: "--ar 1:1"
+
+  - key: portrait_3_4
+    label: "3:4 小红书封面"
+    ratio: "3:4"
+    desc: 小红书首图 / 杂志封面
+    use_cases: [小红书封面, 杂志封面, 时尚海报]
+    typical_pixels: "1080x1440"
+    optimal_layout: 上部留白用于标题
+    supported_models: [all]
+    mj_param: "--ar 3:4"
+    chinese_social: xiaohongshu
+
+  - key: portrait_2_3
+    label: "2:3 海报"
+    ratio: "2:3"
+    desc: 标准海报 / 印刷比例
+    use_cases: [海报, 电影海报, 杂志内页]
+    typical_pixels: "1024x1536"
+    supported_models: [all]
+    mj_param: "--ar 2:3"
+
+  - key: portrait_9_16
+    label: "9:16 抖音/短视频"
+    ratio: "9:16"
+    desc: 抖音 / Reels / Stories 竖屏
+    use_cases: [抖音封面, Stories, 手机锁屏]
+    typical_pixels: "1080x1920"
+    supported_models: [all]
+    mj_param: "--ar 9:16"
+    chinese_social: douyin
+
+  - key: landscape_16_9
+    label: "16:9 公众号头图"
+    ratio: "16:9"
+    desc: 公众号头图 / YouTube / 桌面壁纸
+    use_cases: [公众号头图, YouTube 缩略图, 桌面壁纸]
+    typical_pixels: "1920x1080"
+    supported_models: [all]
+    mj_param: "--ar 16:9"
+    chinese_social: wechat_official
+
+  - key: landscape_3_2
+    label: "3:2 单反摄影"
+    ratio: "3:2"
+    desc: 全画幅相机原生比例
+    use_cases: [摄影作品, 风景摄影, 印刷照片]
+    typical_pixels: "1536x1024"
+    supported_models: [all]
+    mj_param: "--ar 3:2"
+
+  - key: landscape_4_3
+    label: "4:3 经典屏幕"
+    ratio: "4:3"
+    desc: 经典屏幕 / iPad / 老相机
+    use_cases: [iPad, 老电视, 信息图]
+    typical_pixels: "1024x768"
+    supported_models: [all]
+    mj_param: "--ar 4:3"
+
+  - key: cinematic_2_35_1
+    label: "2.35:1 电影宽屏"
+    ratio: "2.35:1"
+    desc: 电影遮幅 cinematic
+    use_cases: [电影截图风, 横向 banner, 宽幅海报]
+    typical_pixels: "2350x1000"
+    supported_models: [midjourney_v7, flux2_pro, sdxl_pony, gpt-image-2]
+    seedream_supported: false
+    seedream_note: 即梦 UI 默认仅提供常规比例，需自定义裁切
+    mj_param: "--ar 2.35:1"
+
+  - key: ultra_wide_21_9
+    label: "21:9 超宽屏"
+    ratio: "21:9"
+    desc: 超宽屏 / 车机 / 电影宽幅
+    use_cases: [车机壁纸, 全景, 头图横幅]
+    typical_pixels: "2520x1080"
+    supported_models: [midjourney_v7, flux2_pro, sdxl_pony, gpt-image-2]
+    mj_param: "--ar 21:9"
+
+  - key: print_4k_3840_2160
+    label: "4K 印刷 (3840×2160)"
+    ratio: "16:9"
+    desc: 4K 高分辨率印刷品
+    use_cases: [4K 印刷, 高清海报, 大屏展示]
+    typical_pixels: "3840x2160"
+    supported_models: [gpt-image-2, flux2_pro, sdxl_pony]
+    gpt_image_2_native: true

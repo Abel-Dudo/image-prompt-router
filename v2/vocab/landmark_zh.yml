@@ -1,0 +1,139 @@
+# landmark_zh — 中国地标（中文专属）
+# Slot[辅助]。15 项
+# evidence: 2y §16 / 1e §2.3 地标
+
+options:
+  - key: forbidden_city
+    label: 故宫
+    location: 北京
+    architecture_features: [红墙黄瓦, 太和殿, 角楼, 琉璃瓦, 飞檐]
+    typical_palette: [紫禁红, 琉璃黄, 朱漆]
+    common_subjects: [雪景故宫, 故宫角楼, 太和殿夕阳, 故宫红墙]
+    keywords_zh: [故宫, 紫禁城]
+    keywords_en: [Forbidden City, Beijing Imperial Palace]
+
+  - key: great_wall
+    label: 长城
+    location: 北京 / 河北 / 甘肃
+    architecture_features: [蜿蜒城墙, 烽火台, 山脊, 砖石垛口]
+    typical_palette: [青灰砖, 山岩黄, 雾气蓝]
+    common_subjects: [长城日出, 雪长城, 金山岭长城, 嘉峪关]
+    keywords_zh: [长城, 万里长城]
+    keywords_en: [Great Wall of China]
+
+  - key: tiantan
+    label: 天坛
+    location: 北京
+    architecture_features: [祈年殿, 圆形蓝瓦顶, 圜丘, 三层圆台]
+    typical_palette: [天坛蓝, 朱红, 金黄]
+    common_subjects: [祈年殿全景, 天坛雪景]
+    keywords_zh: [天坛, 祈年殿]
+    keywords_en: [Temple of Heaven, Tiantan]
+
+  - key: summer_palace
+    label: 颐和园
+    location: 北京
+    architecture_features: [万寿山, 昆明湖, 长廊, 十七孔桥, 佛香阁]
+    typical_palette: [湖蓝, 亭红, 春绿]
+    common_subjects: [十七孔桥日落, 昆明湖春景]
+    keywords_zh: [颐和园, 万寿山]
+    keywords_en: [Summer Palace, Yiheyuan]
+
+  - key: suzhou_garden
+    label: 苏州园林
+    location: 苏州
+    architecture_features: [假山, 太湖石, 园林窗格, 曲廊, 池塘]
+    typical_palette: [白墙黛瓦, 翠竹绿, 池塘青]
+    common_subjects: [拙政园, 留园, 网师园]
+    keywords_zh: [苏州园林, 拙政园, 留园]
+    keywords_en: [Suzhou classical garden]
+
+  - key: west_lake
+    label: 西湖
+    location: 杭州
+    architecture_features: [断桥, 雷峰塔, 苏堤, 三潭印月]
+    typical_palette: [湖青, 晨雾灰, 桃粉]
+    common_subjects: [断桥残雪, 苏堤春晓, 雷峰夕照]
+    keywords_zh: [西湖, 杭州西湖]
+    keywords_en: [West Lake, Hangzhou Xihu]
+
+  - key: huizhou_architecture
+    label: 徽派建筑
+    location: 安徽 黄山 / 江西 婺源
+    architecture_features: [马头墙, 白墙黛瓦, 天井, 砖雕门楼]
+    typical_palette: [纯白墙, 黛黑瓦, 油菜黄]
+    common_subjects: [宏村月沼, 婺源油菜花, 西递]
+    keywords_zh: [徽派建筑, 马头墙, 白墙黛瓦]
+    keywords_en: [Hui-style architecture]
+
+  - key: jiangnan_water_town
+    label: 江南水乡
+    location: 江浙沪
+    architecture_features: [小桥, 流水, 乌篷船, 石拱桥, 河畔民居]
+    typical_palette: [青灰水, 白墙, 烟雨灰]
+    common_subjects: [乌镇, 周庄, 同里, 西塘]
+    keywords_zh: [江南水乡, 乌镇, 周庄]
+    keywords_en: [Jiangnan water town, Wuzhen]
+
+  - key: beijing_hutong
+    label: 北京胡同
+    location: 北京
+    architecture_features: [灰砖, 四合院, 朱红大门, 屋脊兽, 鸽哨]
+    typical_palette: [青灰砖, 朱红门, 槐树绿]
+    common_subjects: [南锣鼓巷, 什刹海胡同, 雪胡同]
+    keywords_zh: [北京胡同, 四合院]
+    keywords_en: [Beijing hutong, siheyuan courtyard]
+
+  - key: shanghai_lilong
+    label: 上海弄堂
+    location: 上海
+    architecture_features: [石库门, 红砖外墙, 老洋房, 晾衣绳, 弄堂窗]
+    typical_palette: [红砖, 复古暗绿, 老黄]
+    common_subjects: [石库门, 老上海弄堂, 民国上海]
+    keywords_zh: [上海弄堂, 石库门]
+    keywords_en: [Shanghai lilong, shikumen]
+
+  - key: fujian_tulou
+    label: 福建土楼
+    location: 福建
+    architecture_features: [圆形土楼, 夯土墙, 内院, 木梁]
+    typical_palette: [土黄, 木褐, 青瓦灰]
+    common_subjects: [永定土楼, 南靖土楼]
+    keywords_zh: [福建土楼, 客家土楼]
+    keywords_en: [Fujian tulou, Hakka earth building]
+
+  - key: lijiang_old_town
+    label: 丽江古城
+    location: 云南
+    architecture_features: [纳西木屋, 石板路, 流水穿城]
+    typical_palette: [木褐, 青石灰, 雪山白]
+    common_subjects: [丽江雪山, 古城街景]
+    keywords_zh: [丽江古城, 大研]
+    keywords_en: [Lijiang Old Town]
+
+  - key: pingyao
+    label: 平遥古城
+    location: 山西
+    architecture_features: [城墙城楼, 票号, 古市街]
+    typical_palette: [青砖, 朱漆, 暗黄]
+    common_subjects: [平遥城墙, 日升昌票号]
+    keywords_zh: [平遥, 平遥古城]
+    keywords_en: [Pingyao Ancient City]
+
+  - key: potala_palace
+    label: 布达拉宫
+    location: 西藏
+    architecture_features: [白宫红宫, 阶梯式建筑, 金顶]
+    typical_palette: [白墙, 朱红, 金顶, 雪山蓝]
+    common_subjects: [布达拉宫日落, 经幡]
+    keywords_zh: [布达拉宫]
+    keywords_en: [Potala Palace, Lhasa]
+
+  - key: chengdu_western_tibet
+    label: 川西藏式
+    location: 四川川西
+    architecture_features: [藏式碉楼, 经幡, 牦牛]
+    typical_palette: [雪山白, 草甸绿, 经幡彩]
+    common_subjects: [稻城亚丁, 色达]
+    keywords_zh: [川西, 藏式]
+    keywords_en: [Western Sichuan Tibetan style]

@@ -1,0 +1,657 @@
+# image-prompt-router v2 — 生图模型特征矩阵
+#
+# 关键变化（vs v1）：
+# - 新增 14 个特征字段（prompt_form / negative_supported / weight_syntax /
+#   quality_boosters_helpful / max_prompt_words / hard_token_limit /
+#   params_in_prompt / slot_overrides / released / deprecated / retired_date /
+#   default / medium / vendor）
+# - 新增 11 个模型（v1 9 → v2 17）
+# - DALL·E 3 标 deprecated（retired_date 2026-05-12）
+# - scores 拆 text_render → chinese_text_render + english_text_render；
+#   新增 vector_native / transparent_bg / rewrite_risk
+#
+# 来源：research/analysis/2z-syntax-quality.md §11；
+#       research/reports/1d-supp-gpt-image.md §5；
+#       research/reports/1d-model-official-docs.md
+
+metadata:
+  version: "2.0"
+  updated: "2026-05-26"
+  schema:
+    score_fields: [photoreal, artistic, chinese_lang, chinese_text_render,
+                   english_text_render, long_prompt, consistency,
+                   vector_native, transparent_bg, rewrite_risk]
+    score_range: [1, 5]
+
+models:
+  # =========================================================================
+  # OpenAI 系
+  # =========================================================================
+
+  - key: gpt-image-2
+    label: "GPT-Image 2"
+    vendor: openai
+    released: "2026-04-21"
+    deprecated: false
+    default: true
+    medium: image
+    scores:
+      photoreal: 5
+      artistic: 5
+      chinese_lang: 5
+      chinese_text_render: 4
+      english_text_render: 5
+      long_prompt: 5
+      consistency: 5
+      vector_native: 1
+      transparent_bg: 0
+      rewrite_risk: 0
+    prompt_form: structured
+    negative_supported: false
+    weight_syntax: none
+    quality_boosters_helpful: false
+    max_prompt_words: 1500
+    hard_token_limit: null
+    params_in_prompt: []
+    slot_overrides:
+      add: [reference_image]
+      remove: [negative_prompt, model_parameters, style_reference]
+    notes: "中文海报 / 4K / 多面板一致性；不支持透明背景（回退 1.5）"
+
+  - key: gpt-image-1.5
+    label: "GPT-Image 1.5 (Hazel-gen)"
+    vendor: openai
+    released: "2025-12-16"
+    deprecated: false
+    default: false
+    medium: image
+    scores:
+      photoreal: 4
+      artistic: 4
+      chinese_lang: 4
+      chinese_text_render: 2
+      english_text_render: 5
+      long_prompt: 5
+      consistency: 4
+      vector_native: 1
+      transparent_bg: 5
+      rewrite_risk: 0
+    prompt_form: structured
+    negative_supported: false
+    weight_syntax: none
+    quality_boosters_helpful: false
+    max_prompt_words: 600
+    hard_token_limit: null
+    params_in_prompt: []
+    slot_overrides:
+      add: [reference_image]
+      remove: [negative_prompt, model_parameters, style_reference]
+    notes: "OpenAI 系唯一支持透明 PNG；input_fidelity low/high 可调"
+
+  - key: gpt-image-1
+    label: "GPT-Image 1"
+    vendor: openai
+    released: "2025-04"
+    deprecated: false
+    default: false
+    medium: image
+    scores:
+      photoreal: 4
+      artistic: 4
+      chinese_lang: 3
+      chinese_text_render: 1
+      english_text_render: 4
+      long_prompt: 4
+      consistency: 3
+      vector_native: 1
+      transparent_bg: 5
+      rewrite_risk: 0
+    prompt_form: structured
+    negative_supported: false
+    weight_syntax: none
+    quality_boosters_helpful: false
+    max_prompt_words: 600
+    hard_token_limit: null
+    params_in_prompt: []
+    slot_overrides:
+      add: [reference_image]
+      remove: [negative_prompt, model_parameters, style_reference]
+    notes: "legacy 兼容；新项目优先 1.5/2"
+
+  - key: dall-e-3
+    label: "DALL·E 3 (Deprecated)"
+    vendor: openai
+    released: "2023-10"
+    deprecated: true
+    retired_date: "2026-05-12"
+    default: false
+    medium: image
+    scores:
+      photoreal: 4
+      artistic: 4
+      chinese_lang: 2
+      chinese_text_render: 1
+      english_text_render: 3
+      long_prompt: 5
+      consistency: 3
+      vector_native: 1
+      transparent_bg: 0
+      rewrite_risk: 5
+    prompt_form: natural
+    negative_supported: false
+    weight_syntax: none
+    quality_boosters_helpful: false
+    max_prompt_words: null
+    hard_token_limit: 4000
+    params_in_prompt: []
+    slot_overrides:
+      add: []
+      remove: [negative_prompt, model_parameters, reference_image, style_reference]
+    notes: "已 2026-05-12 下线；deprecation warning + 推 gpt-image-2"
+
+  # =========================================================================
+  # Black Forest Labs / Flux
+  # =========================================================================
+
+  - key: flux2_pro
+    label: "Flux 2 [pro]"
+    vendor: black_forest_labs
+    released: "2025"
+    deprecated: false
+    default: false
+    medium: image
+    scores:
+      photoreal: 5
+      artistic: 4
+      chinese_lang: 2
+      chinese_text_render: 1
+      english_text_render: 5
+      long_prompt: 5
+      consistency: 5
+      vector_native: 1
+      transparent_bg: 0
+      rewrite_risk: 0
+    prompt_form: natural
+    negative_supported: false
+    weight_syntax: none
+    quality_boosters_helpful: false
+    max_prompt_words: 80
+    hard_token_limit: 32000
+    params_in_prompt: []
+    slot_overrides:
+      add: [reference_image]
+      remove: [negative_prompt, model_parameters, style_reference]
+    notes: "Subject + Action + Style + Context；'Filler hurts'；32K context；30-80 词"
+
+  - key: flux2_klein
+    label: "Flux 2 [Klein]"
+    vendor: black_forest_labs
+    released: "2025"
+    deprecated: false
+    default: false
+    medium: image
+    scores:
+      photoreal: 4
+      artistic: 4
+      chinese_lang: 2
+      chinese_text_render: 1
+      english_text_render: 4
+      long_prompt: 4
+      consistency: 4
+      vector_native: 1
+      transparent_bg: 0
+      rewrite_risk: 0
+    prompt_form: natural
+    negative_supported: false
+    weight_syntax: none
+    quality_boosters_helpful: false
+    max_prompt_words: 80
+    hard_token_limit: 32000
+    params_in_prompt: []
+    slot_overrides:
+      add: [reference_image]
+      remove: [negative_prompt, model_parameters, style_reference]
+    notes: "Flux 2 4B/9B 小模型版；编辑能力提升；本地部署优选"
+
+  - key: flux_dev
+    label: "Flux Dev (开源)"
+    vendor: black_forest_labs
+    released: "2024"
+    deprecated: false
+    default: false
+    medium: image
+    scores:
+      photoreal: 4
+      artistic: 4
+      chinese_lang: 2
+      chinese_text_render: 1
+      english_text_render: 3
+      long_prompt: 4
+      consistency: 4
+      vector_native: 1
+      transparent_bg: 0
+      rewrite_risk: 0
+    prompt_form: natural
+    negative_supported: false
+    weight_syntax: none
+    quality_boosters_helpful: false
+    max_prompt_words: 80
+    hard_token_limit: 512
+    params_in_prompt: []
+    slot_overrides:
+      add: [reference_image]
+      remove: [negative_prompt, model_parameters]
+    notes: "本地可跑、社区 LoRA 多"
+
+  # =========================================================================
+  # Midjourney
+  # =========================================================================
+
+  - key: midjourney_v7
+    label: "Midjourney v7"
+    vendor: midjourney
+    released: "2025"
+    deprecated: false
+    default: false
+    medium: image
+    scores:
+      photoreal: 4
+      artistic: 5
+      chinese_lang: 2
+      chinese_text_render: 1
+      english_text_render: 3
+      long_prompt: 3
+      consistency: 4
+      vector_native: 1
+      transparent_bg: 0
+      rewrite_risk: 0
+    prompt_form: natural
+    negative_supported: true
+    weight_syntax: none
+    quality_boosters_helpful: false
+    max_prompt_words: 60
+    hard_token_limit: 6000
+    params_in_prompt: ["--ar", "--s", "--c", "--w", "--no", "--raw", "--q",
+                       "--seed", "--sref", "--sw", "--sv", "--cref", "--oref",
+                       "--ow", "--iw", "--exp", "--tile", "--draft", "--niji"]
+    slot_overrides:
+      add: [model_parameters, reference_image]
+      remove: [negative_prompt]
+    notes: "美学最强；30-60 词主体；末尾命令式参数；图片参考 URL 放最前"
+
+  - key: niji_v6
+    label: "Niji Journey v6"
+    vendor: midjourney
+    released: "2024"
+    deprecated: false
+    default: false
+    medium: image
+    scores:
+      photoreal: 2
+      artistic: 5
+      chinese_lang: 2
+      chinese_text_render: 1
+      english_text_render: 2
+      long_prompt: 3
+      consistency: 4
+      vector_native: 1
+      transparent_bg: 0
+      rewrite_risk: 0
+    prompt_form: tag
+    negative_supported: true
+    weight_syntax: a1111
+    quality_boosters_helpful: true
+    max_prompt_words: 60
+    hard_token_limit: 77
+    params_in_prompt: ["--ar", "--s", "--niji", "--style"]
+    slot_overrides:
+      add: [negative_prompt]
+      remove: [model_parameters]
+    notes: "MJ 二次元分支；Danbooru 派 tag 流；动漫顶级"
+
+  # =========================================================================
+  # Stability AI / SD
+  # =========================================================================
+
+  - key: sd_3.5_large
+    label: "Stable Diffusion 3.5 Large"
+    vendor: stability_ai
+    released: "2024-10"
+    deprecated: false
+    default: false
+    medium: image
+    scores:
+      photoreal: 4
+      artistic: 4
+      chinese_lang: 2
+      chinese_text_render: 1
+      english_text_render: 3
+      long_prompt: 4
+      consistency: 4
+      vector_native: 1
+      transparent_bg: 0
+      rewrite_risk: 0
+    prompt_form: hybrid
+    negative_supported: true
+    weight_syntax: a1111
+    quality_boosters_helpful: false
+    max_prompt_words: 75
+    hard_token_limit: 77
+    params_in_prompt: []
+    slot_overrides:
+      add: [negative_prompt]
+      remove: [model_parameters]
+    notes: "T5 + CLIP；Style → Subject → Composition → Lighting → Tech"
+
+  - key: sdxl_pony
+    label: "SDXL + Pony / Illustrious"
+    vendor: stability_ai
+    released: "2023-07"
+    deprecated: false
+    default: false
+    medium: image
+    scores:
+      photoreal: 4
+      artistic: 4
+      chinese_lang: 2
+      chinese_text_render: 1
+      english_text_render: 2
+      long_prompt: 3
+      consistency: 4
+      vector_native: 1
+      transparent_bg: 0
+      rewrite_risk: 0
+    prompt_form: tag
+    negative_supported: true
+    weight_syntax: a1111
+    quality_boosters_helpful: true
+    max_prompt_words: 75
+    hard_token_limit: 77
+    params_in_prompt: []
+    slot_overrides:
+      add: [negative_prompt]
+      remove: [model_parameters]
+    notes: "tag 流；自由度最高；75 词 CLIP 截断"
+
+  # =========================================================================
+  # 中文模型
+  # =========================================================================
+
+  - key: seedream_4.5
+    label: "即梦 / Seedream 4.5"
+    vendor: bytedance
+    released: "2025"
+    deprecated: false
+    default: false
+    medium: image
+    scores:
+      photoreal: 4
+      artistic: 4
+      chinese_lang: 5
+      chinese_text_render: 5
+      english_text_render: 4
+      long_prompt: 4
+      consistency: 4
+      vector_native: 1
+      transparent_bg: 0
+      rewrite_risk: 0
+    prompt_form: natural
+    negative_supported: true
+    weight_syntax: none
+    quality_boosters_helpful: false
+    max_prompt_words: null
+    hard_token_limit: 200
+    params_in_prompt: []
+    slot_overrides:
+      add: [dynasty, holiday, negative_prompt, reference_image]
+      remove: [model_parameters, style_reference]
+    notes: "中文文字渲染最强 (~97.88%)；古风/汉服/节庆/节气首选"
+
+  - key: kolors
+    label: "可灵 Kolors"
+    vendor: kuaishou
+    released: "2024"
+    deprecated: false
+    default: false
+    medium: image
+    scores:
+      photoreal: 4
+      artistic: 4
+      chinese_lang: 5
+      chinese_text_render: 4
+      english_text_render: 3
+      long_prompt: 3
+      consistency: 3
+      vector_native: 1
+      transparent_bg: 0
+      rewrite_risk: 0
+    prompt_form: natural
+    negative_supported: true
+    weight_syntax: none
+    quality_boosters_helpful: false
+    max_prompt_words: null
+    hard_token_limit: 200
+    params_in_prompt: []
+    slot_overrides:
+      add: [dynasty, holiday, negative_prompt]
+      remove: [model_parameters, style_reference]
+    notes: "首个原生支持中文文本生成的开源模型；5W1H 公式"
+
+  # =========================================================================
+  # 文字 / 矢量专长
+  # =========================================================================
+
+  - key: ideogram_v3
+    label: "Ideogram v3"
+    vendor: ideogram
+    released: "2025"
+    deprecated: false
+    default: false
+    medium: image
+    scores:
+      photoreal: 3
+      artistic: 4
+      chinese_lang: 2
+      chinese_text_render: 1
+      english_text_render: 5
+      long_prompt: 4
+      consistency: 4
+      vector_native: 1
+      transparent_bg: 0
+      rewrite_risk: 0
+    prompt_form: natural
+    negative_supported: true
+    weight_syntax: none
+    quality_boosters_helpful: false
+    max_prompt_words: null
+    hard_token_limit: null
+    params_in_prompt: []
+    slot_overrides:
+      add: [negative_prompt]
+      remove: [model_parameters, style_reference]
+    notes: "英文文字渲染最强；'all caps' / 'title case' 描述；Magic Prompt"
+
+  - key: recraft_v4
+    label: "Recraft V4"
+    vendor: recraft
+    released: "2025"
+    deprecated: false
+    default: false
+    medium: image
+    scores:
+      photoreal: 3
+      artistic: 4
+      chinese_lang: 3
+      chinese_text_render: 2
+      english_text_render: 5
+      long_prompt: 4
+      consistency: 4
+      vector_native: 5
+      transparent_bg: 5
+      rewrite_risk: 0
+    prompt_form: natural
+    negative_supported: true
+    weight_syntax: none
+    quality_boosters_helpful: false
+    max_prompt_words: null
+    hard_token_limit: null
+    params_in_prompt: []
+    slot_overrides:
+      add: [negative_prompt, reference_image]
+      remove: [model_parameters, style_reference]
+    notes: "矢量/平面/品牌设计向；7 槽模板；唯一原生 vector / SVG 输出"
+
+  # =========================================================================
+  # 其他
+  # =========================================================================
+
+  - key: nano_banana_2
+    label: "Nano Banana 2 (NB Pro)"
+    vendor: google
+    released: "2025-12"
+    deprecated: false
+    default: false
+    medium: image
+    scores:
+      photoreal: 5
+      artistic: 4
+      chinese_lang: 3
+      chinese_text_render: 3
+      english_text_render: 4
+      long_prompt: 5
+      consistency: 5
+      vector_native: 1
+      transparent_bg: 0
+      rewrite_risk: 0
+    prompt_form: structured
+    negative_supported: false
+    weight_syntax: none
+    quality_boosters_helpful: false
+    max_prompt_words: 1000
+    hard_token_limit: null
+    params_in_prompt: []
+    slot_overrides:
+      add: [reference_image]
+      remove: [negative_prompt, model_parameters]
+    notes: "低成本量产 ($0.02)；多元素 / 多面板复杂构图；JSON 模板支持"
+
+  - key: kling
+    label: "可灵视频 (Kling)"
+    vendor: kuaishou
+    released: "2024"
+    deprecated: false
+    default: false
+    medium: video
+    scores:
+      photoreal: 4
+      artistic: 3
+      chinese_lang: 5
+      chinese_text_render: 2
+      english_text_render: 2
+      long_prompt: 3
+      consistency: 3
+      vector_native: 1
+      transparent_bg: 0
+      rewrite_risk: 0
+    prompt_form: natural
+    negative_supported: true
+    weight_syntax: none
+    quality_boosters_helpful: false
+    max_prompt_words: null
+    hard_token_limit: 200
+    params_in_prompt: []
+    slot_overrides:
+      add: [reference_image, negative_prompt]
+      remove: [model_parameters, style_reference]
+    notes: "视频模型；Subject + Movement + Scene + Camera Language + Lighting + Atmosphere"
+
+# =========================================================================
+# slot → 特征加权规则
+# =========================================================================
+# 来源：research/analysis/2z-syntax-quality.md §11.6
+
+slot_to_features:
+  task_type:
+    poster_typography:    {english_text_render: 3, vector_native: 1}
+    ui_screenshot:        {english_text_render: 3, consistency: 2}
+    infographic:          {english_text_render: 3, long_prompt: 2}
+    logo_brand:           {vector_native: 5, english_text_render: 2}
+    portrait_photo:       {photoreal: 3}
+    product_shot:         {photoreal: 2, transparent_bg: 1}
+    architecture_render:  {photoreal: 2, consistency: 2}
+    character_design:     {consistency: 2, artistic: 2}
+    scene_concept:        {long_prompt: 1, artistic: 1}
+    illustration_general: {artistic: 2}
+    anime_artwork:        {artistic: 3}
+    social_cover:         {chinese_text_render: 2}
+
+  style_family:
+    photorealistic:           {photoreal: 3}
+    concept_illustration:     {artistic: 2}
+    anime_2d:                 {artistic: 2}
+    cgi_3d:                   {photoreal: 2, consistency: 2}
+    artistic_painterly:       {artistic: 3}
+    graphic_design:           {english_text_render: 2, artistic: 1}
+    chinese_traditional:      {chinese_lang: 3, chinese_text_render: 1}
+    editorial_web:            {english_text_render: 2, artistic: 2}
+    cinematic_film:           {photoreal: 2, artistic: 2}
+    retro_futurism:           {artistic: 2}
+    stylized_render:          {artistic: 2, consistency: 1}
+    infographic_diagrammatic: {english_text_render: 3, long_prompt: 2}
+
+  language_zh: {chinese_lang: 2}
+  text_in_image_zh: {chinese_text_render: 5}
+  text_in_image_en: {english_text_render: 3}
+  transparent_bg_required: {transparent_bg: 5}
+  long_prompt_present: {long_prompt: 2}
+  artist_ref_present: {artistic: 2}
+  reference_image_present: {consistency: 2}
+
+  # 反向规则 — 按目标模型奖惩
+  negative_prompt_required:
+    sdxl_pony: 5
+    sd_3.5_large: 5
+    niji_v6: 4
+    seedream_4.5: 3
+    recraft_v4: 3
+    kling: 3
+    flux2_pro: -5
+    flux2_klein: -5
+    flux_dev: -5
+    gpt-image-2: -3
+    gpt-image-1.5: -3
+    dall-e-3: -5
+    midjourney_v7: -1
+
+  # 中文文字进英文模型 → 强反向
+  chinese_text_in_image:
+    seedream_4.5: 5
+    kolors: 5
+    gpt-image-2: 3
+    nano_banana_2: 2
+    midjourney_v7: -5
+    flux2_pro: -3
+    sdxl_pony: -5
+    sd_3.5_large: -5
+    dall-e-3: -5
+    ideogram_v3: -3
+
+  # JSON 输出形态需求
+  output_format_json:
+    flux2_pro: 3
+    nano_banana_2: 3
+    gpt-image-2: 2
+
+  # MJ 命令式参数需求
+  mj_parameters_present:
+    midjourney_v7: 5
+
+  # dynasty / holiday / solar_term / landmark_zh 任一非空 → 中文模型加权
+  zh_cultural_anchor_present:
+    seedream_4.5: 5
+    kolors: 4
+    gpt-image-2: 2
+    midjourney_v7: -2
+    flux2_pro: -2
+    sdxl_pony: -3
+    dall-e-3: -3

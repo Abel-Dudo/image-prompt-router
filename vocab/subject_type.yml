@@ -1,0 +1,29 @@
+# subject_type — 题材大类
+# 这是 Slot[1]，所有图都从这里起步。
+# 选项尽量少而正交，5 个最佳。
+
+options:
+  - key: portrait
+    label: 人物 / 角色
+    desc: 真人、半身像、特写、角色概念图
+    keywords: [person, portrait, character, figure]
+
+  - key: scene
+    label: 场景 / 环境
+    desc: 都市、自然、室内、未来空间、风景
+    keywords: [scene, landscape, environment, cityscape, interior]
+
+  - key: product
+    label: 产品 / 物件
+    desc: 商品视觉、概念硬件、静物、装置
+    keywords: [product, object, still life, hardware]
+
+  - key: concept
+    label: 概念 / 叙事
+    desc: 海报感、有故事的画面、电影分镜、合成构图
+    keywords: [conceptual, narrative, poster, composite]
+
+  - key: abstract
+    label: 抽象 / 图形
+    desc: 几何、粒子、数据可视、纹理、纯视觉
+    keywords: [abstract, geometric, generative, texture]

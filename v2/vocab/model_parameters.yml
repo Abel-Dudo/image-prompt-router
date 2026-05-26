@@ -1,0 +1,25 @@
+# model_parameters — MJ v7 命令式参数
+# Slot[19]，仅 midjourney_v7 / niji_v6 适用
+# evidence: 1a §6 / 1d MJ v7 完整参数表
+
+options:
+  - {key: aspect_ratio, flag: --ar, label: 长宽比, values: ["1:1", "16:9", "9:16", "4:5", "3:4", "21:9", "2.35:1"], applies_to: [midjourney_v7, niji_v6]}
+  - {key: stylize, flag: --s, label: 美学强度, range: [0, 1000], default: 100, note: "0-150 写实；200-500 平衡；750-1000 强艺术化", applies_to: [midjourney_v7, niji_v6]}
+  - {key: chaos, flag: --c, label: 4 张差异度, range: [0, 100], default: 0, applies_to: [midjourney_v7]}
+  - {key: weird, flag: --w, label: 怪异度, range: [0, 3000], default: 0, applies_to: [midjourney_v7]}
+  - {key: no_negative, flag: --no, label: 负向词, values: "any keywords", note: "≈ -0.5 权重；可堆叠多个", applies_to: [midjourney_v7]}
+  - {key: raw, flag: --raw, label: 关闭默认美化, note: "写实推荐", applies_to: [midjourney_v7]}
+  - {key: quality, flag: --q, label: GPU 强度, values: [0.25, 0.5, 1, 2, 4], default: 1, applies_to: [midjourney_v7]}
+  - {key: seed, flag: --seed, label: 固定种子, range: [0, 4294967295], applies_to: [midjourney_v7, niji_v6]}
+  - {key: tile, flag: --tile, label: 无缝平铺, type: flag, applies_to: [midjourney_v7]}
+  - {key: experimental, flag: --exp, label: V7 独有美学叠加, range: [0, 100], default: 0, applies_to: [midjourney_v7]}
+  - {key: image_weight, flag: --iw, label: 图像参考权重, range: [0, 3], default: 1, applies_to: [midjourney_v7]}
+  - {key: style_reference, flag: --sref, label: 风格参考 URL, values: "URL or random", note: "支持多张 URL::weight", applies_to: [midjourney_v7]}
+  - {key: style_weight, flag: --sw, label: sref 强度, range: [0, 1000], default: 100, applies_to: [midjourney_v7]}
+  - {key: style_version, flag: --sv, label: sref 算法版本, values: [1, 2, 3, 4, 5, 6], default: 4, applies_to: [midjourney_v7]}
+  - {key: character_reference, flag: --cref, label: 角色参考 URL, values: "URL", applies_to: [midjourney_v7]}
+  - {key: omni_reference, flag: --oref, label: V7 独有 omni reference, values: "URL", note: "GPU 翻倍；与 q=4 不兼容", applies_to: [midjourney_v7]}
+  - {key: omni_weight, flag: --ow, label: oref 强度, range: [1, 1000], default: 100, note: "建议 < 400", applies_to: [midjourney_v7]}
+  - {key: niji, flag: --niji, label: 切换到 Niji 动漫模型, values: [4, 5, 6], applies_to: [midjourney_v7]}
+  - {key: draft, flag: --draft, label: V7 独有草稿模式, type: flag, note: "速度 10x，成本约一半", applies_to: [midjourney_v7]}
+  - {key: version, flag: --v, label: 模型版本, values: [5, "5.2", 6, "6.1", 7], default: 7, applies_to: [midjourney_v7]}

@@ -1,0 +1,107 @@
+# style_specific — 风格族下的具体风格 (v2)
+# Slot[12]，按 style_family 分组，约 50 项
+# evidence: 2y §4 / §18 重命名清单
+# 改造：cinematic 升 family；greg_rutkowski → epic_fantasy_oil；
+#       mike_winkelmann → dystopian_megastructure_3d；brutalist → web_brutalism；
+#       chinese_ink desc 加 'no Japanese ukiyo-e style'
+
+groups:
+
+  photorealistic:
+    - {key: documentary_realism, label: 纪实写实, desc: 真实瞬间 nat geo / 街拍纪录, keywords_en: [documentary realism, candid moment]}
+    - {key: blade_runner_2049_lookalike, label: 银翼杀手 2049 风, desc: 雾霾橘黄霓虹冷蓝 anamorphic, keywords_en: [hazy orange atmosphere, neon cool blue, anamorphic flare]}
+    - {key: nat_geo, label: 国家地理纪实, desc: 自然光人文记录, keywords_en: [national geographic style, wildlife documentary]}
+    - {key: fashion_editorial_vogue, label: 时尚大片 (Vogue 风), desc: 时装感棚拍强光影, keywords_en: [vogue fashion editorial, high-fashion lighting]}
+    - {key: street_documentary, label: 街头纪实, desc: 35mm 胶片城市感, keywords_en: [street photography, 35mm documentary]}
+    - {key: kodak_portra_lookbook, label: Kodak Portra 400 lookbook, desc: 自然肤色柔和复古, keywords_en: [Kodak Portra 400, soft skin tone, lifestyle film look]}
+    - {key: cinestill_800t_neon, label: Cinestill 800T 霓虹夜, desc: 钨光夜景霓虹光晕, keywords_en: [Cinestill 800T, tungsten night, neon halation]}
+    - {key: disposable_camera_y2k, label: Y2K 一次性相机, desc: 直闪 light leaks date stamp, keywords_en: [disposable camera, direct flash, light leaks, date stamp]}
+    - {key: polaroid_instax, label: 宝丽来 / Instax 即时, desc: 白边柔焦轻微过曝, keywords_en: [polaroid instant photo, instax frame]}
+    - {key: iphone_flash_party, label: iPhone 直闪派对, desc: 现场直闪抓拍, keywords_en: [iphone flash photo, candid party shot]}
+    - {key: wedding_photography, label: 婚纱摄影, desc: 浪漫柔光白纱户外金光, keywords_en: [wedding photography, romantic soft light]}
+    - {key: film_grain_70s, label: 70s 胶片复古, desc: 颗粒感褪色 Kodak Gold 200, keywords_en: [70s film grain, faded color, vintage Kodak Gold]}
+
+  concept_illustration:
+    - {key: artstation_trending, label: Artstation 主流概念, desc: 大型场景电影感, keywords_en: [artstation trending, cinematic concept art]}
+    - {key: dieselpunk, label: 柴油朋克, desc: 蒸汽金属复古未来, keywords_en: [dieselpunk, retro-future industrial]}
+    - {key: solarpunk, label: 太阳朋克, desc: 绿色生态温暖希望感未来, keywords_en: [solarpunk, eco-utopia]}
+    - {key: dystopian_megastructure_3d, label: 反乌托邦巨构 3D（原 Beeple 风）, desc: 巨物末日感霓虹废土, keywords_en: [dystopian megastructure, colossal 3d render]}
+    - {key: epic_fantasy_oil, label: 史诗奇幻油画（原 Greg Rutkowski 风）, desc: epic fantasy oil painting dramatic chiaroscuro heroic composition, keywords_en: [epic fantasy oil painting, dramatic chiaroscuro, heroic composition], ethics_note: "trait-based replacement for explicit Greg Rutkowski tag"}
+    - {key: moebius, label: Moebius / 法式漫画风, desc: 线稿+淡彩奇幻几何, keywords_en: [moebius, ligne claire, french comics]}
+    - {key: neonpunk_synthwave, label: 霓虹朋克 / 合成波, desc: 紫粉霓虹网格地平线 80s, keywords_en: [neonpunk, synthwave, retro 80s neon]}
+    - {key: atompunk_50s_scifi, label: 原子朋克 50s 科幻, desc: 火箭尾翼原子图标, keywords_en: [atompunk, 50s retro sci-fi]}
+    - {key: biopunk_organic_tech, label: 生物朋克, desc: 有机机械菌丝接口, keywords_en: [biopunk, organic tech, biomechanical]}
+
+  anime_2d:
+    - {key: ghibli, label: 吉卜力 (宫崎骏), desc: 温暖自然童话感, keywords_en: [studio ghibli, miyazaki, hand-painted anime]}
+    - {key: makoto_shinkai, label: 新海诚, desc: 强光晕晚霞青春感, keywords_en: [makoto shinkai, glowing sunset]}
+    - {key: kyoto_animation, label: 京阿尼日常系, desc: 校园温馨细腻, keywords_en: [kyoto animation, slice of life anime]}
+    - {key: shonen_action, label: 少年战斗番, desc: 高对比动感线条, keywords_en: [shonen action anime, dynamic action lines]}
+    - {key: 90s_retro_anime, label: 90 年代复古赛璐璐, desc: AKIRA / EVA 时代质感, keywords_en: [90s retro anime, akira-style]}
+    - {key: tezuka_classic, label: 手冢治虫古典, desc: 圆润童趣初代漫画感, keywords_en: [osamu tezuka classic, vintage manga]}
+    - {key: webtoon_korean, label: 韩漫 webtoon, desc: 竖屏长条清亮配色, keywords_en: [korean webtoon, vertical scroll comic]}
+    - {key: danbooru_anime_xl, label: Danbooru / Animagine 标签流, desc: SD/Pony 必带 1girl masterpiece score_9 标签, keywords_en: [danbooru tags, animagine xl]}
+
+  cgi_3d:
+    - {key: pixar, label: 皮克斯 / 迪士尼 3D, desc: 圆润柔光卡通真实感, keywords_en: [pixar style 3d, disney cgi]}
+    - {key: unreal_engine_5, label: UE5 影视级渲染, desc: 极致细节 Lumen 光照, keywords_en: [unreal engine 5, lumen lighting]}
+    - {key: octane_studio, label: Octane / 工作室渲染, desc: 玻璃金属漂浮超清, keywords_en: [octane render, studio cgi]}
+    - {key: stop_motion, label: 定格动画质感, desc: Laika 毛毡手工感, keywords_en: [stop motion, laika style]}
+    - {key: low_poly, label: 低多边形, desc: 几何扁平多色装饰风, keywords_en: [low poly, faceted geometry]}
+    - {key: clay_render, label: 黏土 / Blender clay, desc: 暖色柔光可爱风, keywords_en: [clay render, blender clay material]}
+    - {key: origami_paper_craft, label: 折纸 / 纸艺, desc: 折痕纸张纹理几何折叠, keywords_en: [origami paper craft, folded paper sculpture]}
+    - {key: lego_minifigure, label: LEGO 乐高积木, desc: 塑料块 minifigure, keywords_en: [lego minifigure, brick build render]}
+
+  artistic_painterly:
+    - {key: oil_classical, label: 古典油画, desc: 伦勃朗光深色调人物厚重, keywords_en: [classical oil painting, rembrandt lighting, chiaroscuro]}
+    - {key: impressionist, label: 印象派, desc: 莫奈笔触光色至上, keywords_en: [impressionist painting, monet, visible brushstrokes]}
+    - {key: watercolor, label: 水彩, desc: 透明晕染清新, keywords_en: [watercolor painting, transparent wash]}
+    - {key: chinese_ink, label: 中国水墨, desc: 留白写意墨色层次 — no Japanese ukiyo-e style, keywords_en: [chinese ink wash painting, shuimo, no Japanese ukiyo-e style], keywords_zh: [水墨, 写意]}
+    - {key: ukiyoe, label: 浮世绘 (日本), desc: 平面装饰线传统色 不要与中国水墨混用, keywords_en: [japanese ukiyo-e woodblock print]}
+    - {key: art_nouveau_mucha, label: 新艺术 (Mucha 风), desc: 装饰花纹长发女性金线, keywords_en: [art nouveau, alphonse mucha style]}
+    - {key: chinese_gongbi, label: 工笔画, desc: 细致勾线+重彩平涂, keywords_en: [chinese gongbi painting, fine-line meticulous], keywords_zh: [工笔]}
+    - {key: qinglv_shanshui, label: 青绿山水, desc: 石青石绿主导, keywords_en: [qinglv shanshui, blue-green Chinese landscape], keywords_zh: [青绿山水]}
+    - {key: dunhuang_mural, label: 敦煌壁画, desc: 飞天佛像矿物色岩壁纹理, keywords_en: [dunhuang mural, mogao caves fresco, flying apsaras], keywords_zh: [敦煌壁画, 飞天]}
+    - {key: thangka_tibetan, label: 唐卡, desc: 藏传佛教金线+矿物色, keywords_en: [tibetan thangka, gold-line buddhist scroll], keywords_zh: [唐卡]}
+
+  graphic_design:
+    - {key: swiss_international, label: Swiss / 国际主义, desc: 网格 Helvetica 极简, keywords_en: [swiss international style, helvetica grid]}
+    - {key: bauhaus, label: 包豪斯, desc: 几何三原色现代主义, keywords_en: [bauhaus, primary colors geometric]}
+    - {key: web_brutalism, label: Web 新粗野主义, desc: 大字硬边单色高对比 web 派, keywords_en: [web brutalism, raw graphic design, harsh contrast]}
+    - {key: editorial_magazine, label: 杂志封面排版, desc: 大标题轴对齐克制, keywords_en: [editorial magazine cover]}
+    - {key: bento_grid_modular, label: Bento 模块网格, desc: 苹果 keynote 风模块化 bento 卡片, keywords_en: [bento grid layout, apple keynote style]}
+    - {key: glassmorphism_liquid, label: 玻璃拟态 / Liquid Glass, desc: 半透明磨砂玻璃彩色光晕, keywords_en: [glassmorphism, liquid glass UI, frosted blur layer]}
+    - {key: morandi_low_saturation, label: 莫兰迪低饱和, desc: 中文社区第一色彩流派, keywords_en: [morandi palette, low saturation muted tones], keywords_zh: [莫兰迪]}
+    - {key: wabi_sabi_neo_chinese, label: 侘寂 / 新中式, desc: 留白+原木+莫兰迪+少量传统纹样, keywords_en: [wabi-sabi neo-Chinese, minimalist negative space], keywords_zh: [侘寂, 新中式]}
+
+  chinese_traditional:
+    - {key: gongbi_realistic, label: 工笔写实, desc: 细线勾勒+重彩平涂, keywords_en: [gongbi realistic Chinese painting]}
+    - {key: xieyi_freehand, label: 写意, desc: 大笔触意境泼墨破墨, keywords_en: [xieyi freehand Chinese painting]}
+    - {key: qinglv_shanshui_blue_green, label: 青绿山水, desc: 石青石绿宫廷山水, keywords_en: [qinglv blue-green landscape painting]}
+    - {key: ink_wash_chinese_strict, label: 中国水墨（严格非日式）, desc: 黑白墨色留白 no Japanese style, keywords_en: [chinese ink wash painting, no Japanese ukiyo-e]}
+    - {key: dunhuang_mural_zh, label: 敦煌壁画, desc: 飞天矿物色岩壁纹理, keywords_en: [dunhuang mural, mogao caves fresco]}
+    - {key: thangka_tibetan_zh, label: 唐卡, desc: 金线对称藏传佛教, keywords_en: [tibetan thangka painting]}
+    - {key: zhongguofeng_modern, label: 现代国风, desc: 古典纹样+现代构图, keywords_en: [modern Zhongguofeng, contemporary Chinese style], keywords_zh: [国风]}
+    - {key: guochao_red_gold, label: 国潮红金, desc: 红金主色+现代图形+传统纹样, keywords_en: [guochao red gold, modern Chinese trend graphic], keywords_zh: [国潮]}
+
+  editorial_web:
+    - {key: editorial_magazine_layout, label: 杂志编辑设计, desc: 大标题+网格+大量留白, keywords_en: [editorial magazine layout]}
+    - {key: swiss_grid, label: Swiss 网格, desc: Helvetica 严格栅格, keywords_en: [swiss grid system, helvetica modernism]}
+    - {key: scrollytelling, label: scrollytelling 长滚动, desc: 长滚动叙事+固定背景+浮动文字, keywords_en: [scrollytelling layout, scroll-driven narrative]}
+    - {key: brutalism_web, label: Web 新粗野, desc: 大字硬边单色高对比, keywords_en: [web brutalism, raw harsh design]}
+    - {key: glassmorphism_liquid_web, label: Liquid Glass, desc: 半透明磨砂玻璃 UI, keywords_en: [glassmorphism UI, liquid glass interface]}
+    - {key: bento_modular_web, label: Bento 卡片网格, desc: Apple Keynote 风模块拼贴, keywords_en: [bento modular grid, apple keynote layout]}
+
+  cinematic_film:
+    - {key: blade_runner_2049, label: 银翼杀手 2049, desc: 雾霾橘黄+霓虹冷蓝+anamorphic, keywords_en: [blade runner 2049, hazy orange neon blue, anamorphic flare]}
+    - {key: wes_anderson, label: 韦斯·安德森, desc: 对称构图糖果色复古饱和, keywords_en: [wes anderson style, symmetrical composition]}
+    - {key: ridley_scott, label: Ridley Scott, desc: 工业宏大烟雾光柱, keywords_en: [ridley scott cinematic, industrial epic]}
+    - {key: spielberg, label: Spielberg, desc: 戏剧逆光人物剪影, keywords_en: [spielberg style, dramatic backlight silhouette]}
+    - {key: fincher, label: David Fincher, desc: 冷调绿黄阴影低饱和, keywords_en: [fincher style, cold green-yellow tone]}
+    - {key: denis_villeneuve, label: Denis Villeneuve, desc: 极简空旷低视点宏大尺度, keywords_en: [denis villeneuve style, minimalist epic scale]}
+
+  retro_futurism:
+    - {key: vaporwave, label: 蒸汽波, desc: 90s 复古紫粉希腊像素, keywords_en: [vaporwave aesthetic, 90s retro purple pink]}
+    - {key: y2k, label: Y2K 千禧风, desc: 金属果冻彩虹科技乐观, keywords_en: [Y2K aesthetic, jelly metal rainbow]}
+    - {key: lo_fi, label: lo-fi 怀旧, desc: 低饱和暖噪点慢节奏, keywords_en: [lo-fi aesthetic, warm grain]}
+    - {key: atompunk, label: 原子朋克, desc: 50s 火箭尾翼原子图标, keywords_en: [atompunk, 50s atomic age retro futurism]}

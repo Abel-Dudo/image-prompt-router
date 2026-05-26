@@ -1,0 +1,119 @@
+# quality_boosters — 质量收尾词，按模型有效/有害矩阵
+# evidence: 2z §2 / 1a §3
+# helpful = 增强；neutral = 中性；harmful = 反作用
+
+options:
+  - key: masterpiece
+    keywords_en: [masterpiece]
+    effect_by_model:
+      sdxl_pony: helpful
+      niji_v6: helpful
+      sd_3.5_large: neutral
+      flux2_pro: harmful
+      midjourney_v7: neutral
+      ideogram_v3: harmful
+      gpt-image-2: harmful
+      seedream_4.5: harmful
+
+  - key: best_quality
+    keywords_en: [best quality]
+    effect_by_model:
+      sdxl_pony: helpful
+      niji_v6: helpful
+      sd_3.5_large: neutral
+      flux2_pro: harmful
+      midjourney_v7: neutral
+      gpt-image-2: harmful
+
+  - key: 8k
+    keywords_en: [8k, 8K, ultra HD]
+    effect_by_model:
+      sdxl_pony: helpful
+      niji_v6: neutral
+      sd_3.5_large: neutral
+      flux2_pro: harmful
+      midjourney_v7: harmful
+      gpt-image-2: harmful
+
+  - key: ultra_detailed
+    keywords_en: [ultra detailed, extremely detailed]
+    effect_by_model:
+      sdxl_pony: helpful
+      sd_3.5_large: neutral
+      flux2_pro: harmful
+      gpt-image-2: harmful
+
+  - key: highly_detailed
+    keywords_en: [highly detailed]
+    effect_by_model:
+      sdxl_pony: helpful
+      flux2_pro: neutral
+      gpt-image-2: neutral
+
+  - key: sharp_focus
+    keywords_en: [sharp focus]
+    effect_by_model:
+      sdxl_pony: helpful
+      flux2_pro: neutral
+      midjourney_v7: neutral
+      gpt-image-2: neutral
+
+  - key: raw_photo
+    keywords_en: [RAW photo, RAW format]
+    effect_by_model:
+      sdxl_pony: helpful
+      flux2_pro: helpful
+      midjourney_v7: helpful   # 替代 --style raw
+      gpt-image-2: neutral
+
+  - key: cinematic
+    keywords_en: [cinematic]
+    effect_by_model:
+      sdxl_pony: helpful
+      flux2_pro: helpful
+      midjourney_v7: helpful
+      gpt-image-2: helpful
+      seedream_4.5: helpful
+      note: "已演化为风格词所有模型保留"
+
+  - key: hyperrealistic
+    keywords_en: [hyperrealistic]
+    effect_by_model:
+      sdxl_pony: helpful
+      flux2_pro: harmful
+      midjourney_v7: neutral
+
+  - key: professional_photography
+    keywords_en: [professional photography]
+    effect_by_model:
+      sdxl_pony: helpful
+      flux2_pro: harmful   # 改写成具体相机/镜头
+      gpt-image-2: harmful
+
+  - key: award_winning
+    keywords_en: [award winning, award-winning]
+    effect_by_model:
+      sdxl_pony: helpful
+      flux2_pro: harmful
+      gpt-image-2: harmful
+
+  - key: trending_on_artstation
+    keywords_en: [trending on artstation]
+    effect_by_model:
+      sdxl_pony: helpful
+      flux2_pro: harmful
+      midjourney_v7: harmful   # 时代已结束
+      gpt-image-2: harmful
+
+  - key: absurdres
+    keywords_en: [absurdres]
+    effect_by_model:
+      sdxl_pony: helpful
+      niji_v6: helpful   # Danbooru 派必备
+      others: neutral
+
+  - key: score_9_up
+    keywords_en: [score_9, score_8_up, score_7_up]
+    effect_by_model:
+      sdxl_pony: helpful   # Pony XL 训练数据特定标签
+      others: neutral

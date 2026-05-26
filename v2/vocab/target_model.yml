@@ -1,0 +1,21 @@
+# 目标模型词库 (17 项)
+# evidence: 1d-supp gpt-image §1 / 1d-model-official-docs / 2x §1 / 2y §16
+
+options:
+  - {key: gpt-image-2, label: "GPT-Image 2", vendor: openai, medium: image, desc: "OpenAI 系默认；中文海报 / 4K / 多面板一致性首选；不支持透明背景"}
+  - {key: gpt-image-1.5, label: "GPT-Image 1.5", vendor: openai, medium: image, desc: "OpenAI 系唯一支持透明 PNG；input_fidelity 可调；低成本量产"}
+  - {key: gpt-image-1, label: "GPT-Image 1", vendor: openai, medium: image, desc: "legacy 兼容；新项目优先 1.5/2"}
+  - {key: dall-e-3, label: "DALL·E 3 (Deprecated)", vendor: openai, medium: image, deprecated: true, retired_date: "2026-05-12", desc: "已下线，自动迁移至 gpt-image-2"}
+  - {key: flux2_pro, label: "Flux 2 [pro]", vendor: black_forest_labs, medium: image, desc: "Subject+Action+Style+Context；32K 长 prompt；写实文字渲染强"}
+  - {key: flux2_klein, label: "Flux 2 [Klein]", vendor: black_forest_labs, medium: image, desc: "Flux 2 小模型版（4B/9B）；编辑能力提升"}
+  - {key: flux_dev, label: "Flux Dev (开源)", vendor: black_forest_labs, medium: image, desc: "本地可跑、社区 LoRA 多"}
+  - {key: midjourney_v7, label: "Midjourney v7", vendor: midjourney, medium: image, desc: "美学最强；命令式参数 --ar/--s/--sref/--cref/--oref"}
+  - {key: niji_v6, label: "Niji v6", vendor: midjourney, medium: image, desc: "MJ 二次元分支；Danbooru 派 tag 流"}
+  - {key: sd_3.5_large, label: "SD 3.5 Large", vendor: stability_ai, medium: image, desc: "T5+CLIP 双编码；Style→Subject→Composition→Lighting；推荐 negative"}
+  - {key: sdxl_pony, label: "SDXL + Pony / Illustrious", vendor: stability_ai, medium: image, desc: "tag 流；权重括号；75 词 CLIP 截断；LoRA 生态"}
+  - {key: seedream_4.5, label: "即梦 / Seedream 4.5", vendor: bytedance, medium: image, desc: "中文文字渲染最强 (~97.88%)；古风/汉服/节庆首选"}
+  - {key: kolors, label: "可灵 Kolors", vendor: kuaishou, medium: image, desc: "首个原生支持中文文本生成的开源模型；5W1H 公式"}
+  - {key: ideogram_v3, label: "Ideogram v3", vendor: ideogram, medium: image, desc: "英文文字渲染最强；Magic Prompt"}
+  - {key: recraft_v4, label: "Recraft V4", vendor: recraft, medium: image, desc: "矢量/Logo/品牌；唯一原生 SVG 输出"}
+  - {key: nano_banana_2, label: "Nano Banana 2", vendor: google, medium: image, desc: "低成本量产 ($0.02)；多元素 / JSON prompt"}
+  - {key: kling, label: "可灵视频 (Kling)", vendor: kuaishou, medium: video, desc: "视频生成；Subject+Movement+Scene+Camera+Lighting+Atmosphere"}

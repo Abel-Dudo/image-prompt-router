@@ -1,0 +1,129 @@
+# 任务类型词库（12 项）
+# 来源: freestylefly 12 类（1b §1.2）+ 1c §4 + 1e §1.4
+# 每项自带 default_lighting / default_composition / default_aspect_ratio / required_negative
+# 用于 compose-final 自动 anchor 注入
+
+options:
+  - key: portrait_photo
+    label: 人像摄影
+    desc: 真人或角色级肖像
+    default_lighting: rembrandt_lighting
+    default_composition: medium_close_up
+    default_aspect_ratio: portrait_3_4
+    required_negative: [bad_anatomy, plastic_skin, doll_like, asymmetric_eyes]
+    recommended_models: [seedream_4_5, midjourney_v7, gpt_image_2, flux2_pro]
+    evidence: 1b §1.2 / 1c §4 portrait 38% / 2y §12
+
+  - key: product_shot
+    label: 产品商业拍摄
+    desc: 电商主图 / 单品白底图 / 静物
+    default_lighting: studio_softbox
+    default_composition: centered_symmetrical
+    default_aspect_ratio: square_1_1
+    required_negative: [low_quality, blurry, watermark, jpeg_artifacts]
+    recommended_models: [seedream_4_5, gpt_image_2, flux2_pro, recraft_v4]
+    evidence: 1b §1.2 Products & E-commerce 35 / 1c §4 product 13% / 1e §2.5
+
+  - key: poster_typography
+    label: 海报排版
+    desc: 文字+视觉的海报、KV、宣传图
+    default_lighting: high_key
+    default_composition: centered_symmetrical
+    default_aspect_ratio: portrait_2_3
+    required_negative: [gibberish_text, unreadable_letters, mockup, sample_labels]
+    recommended_models: [ideogram_v3, recraft_v4, gpt_image_2, seedream_4_5]
+    evidence: 1b §1.2 Posters & Typography 73 / 1e §2.5
+
+  - key: infographic
+    label: 信息图 / 图表
+    desc: 数据可视化、流程图、说明图
+    default_lighting: high_key
+    default_composition: knolling
+    default_aspect_ratio: portrait_3_4
+    required_negative: [gibberish_text, unreadable_letters, blurry]
+    recommended_models: [recraft_v4, ideogram_v3, gpt_image_2]
+    evidence: 1b §1.2 Charts & Infographics 51 / 1c §3.5
+
+  - key: ui_screenshot
+    label: UI 截图
+    desc: app/web 界面、liquid glass、设计稿
+    default_lighting: high_key
+    default_composition: centered_symmetrical
+    default_aspect_ratio: portrait_9_16
+    required_negative: [blurry, jpeg_artifacts, distorted_face]
+    recommended_models: [recraft_v4, gpt_image_2, ideogram_v3]
+    evidence: 1b §1.2 UI & Interfaces 73 / 1c §3.8 liquid glass UI
+
+  - key: architecture_render
+    label: 建筑渲染
+    desc: 建筑外观 / 室内空间 / archviz
+    default_lighting: golden_hour
+    default_composition: leading_lines
+    default_aspect_ratio: landscape_16_9
+    required_negative: [distorted_perspective, blurry, watermark]
+    recommended_models: [flux2_pro, midjourney_v7, gpt_image_2]
+    evidence: 1b §1.2 Architecture & Spaces 11 / Dalabad Archviz
+
+  - key: character_design
+    label: 角色设计
+    desc: 概念角色立绘 / 三视图 / 角色设定
+    default_lighting: studio_softbox
+    default_composition: full_body
+    default_aspect_ratio: portrait_3_4
+    required_negative: [bad_anatomy, bad_hands, fused_fingers, asymmetric_eyes]
+    recommended_models: [midjourney_v7, niji_v6, sdxl_pony, flux2_pro]
+    evidence: 1b §1.2 Characters & People 21（与 portrait 分两类）
+
+  - key: scene_concept
+    label: 场景概念
+    desc: 概念场景 / 世界观插画 / 环境设定
+    default_lighting: cinematic_dramatic
+    default_composition: establishing_shot
+    default_aspect_ratio: cinematic_2_35_1
+    required_negative: [low_quality, blurry, distorted_perspective]
+    recommended_models: [midjourney_v7, flux2_pro, sdxl_pony]
+    evidence: 1a §1 / 1c §4 concept 14%
+
+  - key: illustration_general
+    label: 通用插画
+    desc: 编辑插画 / 杂志配图 / 故事插画
+    default_lighting: high_key
+    default_composition: rule_of_thirds
+    default_aspect_ratio: portrait_3_4
+    required_negative: [low_quality, blurry, watermark]
+    recommended_models: [midjourney_v7, flux2_pro, recraft_v4, niji_v6]
+    evidence: 1b §1.2 Illustration & Art 47
+
+  - key: logo_brand
+    label: Logo / 品牌
+    desc: 标志、品牌视觉、VI
+    default_lighting: high_key
+    default_composition: centered_symmetrical
+    default_aspect_ratio: square_1_1
+    required_negative: [gibberish_text, unreadable_letters, blurry, jpeg_artifacts]
+    recommended_models: [recraft_v4, ideogram_v3]
+    evidence: 1b §1.2 Brand & Logos 23 / 1d Recraft V4 vector_native
+
+  - key: anime_artwork
+    label: 二次元插画
+    desc: 动漫 / 漫画 / 二次元角色
+    default_lighting: rim_light
+    default_composition: medium_shot
+    default_aspect_ratio: portrait_3_4
+    required_negative: [bad_anatomy, bad_hands, fused_fingers, lowres, worst_quality]
+    recommended_models: [niji_v6, sdxl_pony, midjourney_v7]
+    evidence: 1c §5 anime 11% / 1a §3 Niji/Animagine
+
+  - key: social_cover
+    label: 社媒封面
+    desc: 小红书 / 公众号 / 抖音 平台封面
+    default_lighting: golden_hour
+    default_composition: rule_of_thirds
+    default_aspect_ratio: portrait_3_4
+    platform_aspect_overrides:
+      xiaohongshu: portrait_3_4
+      wechat_official: landscape_16_9
+      douyin: portrait_9_16
+    required_negative: [low_quality, blurry, watermark, gibberish_text]
+    recommended_models: [seedream_4_5, gpt_image_2, kolors]
+    evidence: 1e §2.5 中文社媒比例规约 / 1b §1.2 12 类

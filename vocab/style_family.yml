@@ -1,0 +1,34 @@
+# style_family — 风格族
+# 这是 Slot[3]，5 大主流视觉路线。
+# 风格族决定后续渲染语言（写实 vs 插画 vs 3D 等）。
+
+options:
+  - key: photorealistic
+    label: 写实摄影
+    desc: 真实感最强，最容易出片
+    keywords: [photorealistic, photography, dslr, real]
+
+  - key: concept_illustration
+    label: 概念插画 (Artstation)
+    desc: 艺术感和细节兼顾，电影概念图风
+    keywords: [concept art, illustration, artstation, matte painting]
+
+  - key: anime_2d
+    label: 动漫 / 赛璐璐
+    desc: 日漫、京阿尼、新海诚、Ghibli 范式
+    keywords: [anime, cel-shaded, ghibli, 2d animation]
+
+  - key: cgi_3d
+    label: 3D CGI 渲染
+    desc: 游戏过场、Pixar、电影预告片质感
+    keywords: [3d render, cgi, octane, unreal engine]
+
+  - key: artistic_painterly
+    label: 艺术化绘画
+    desc: 油画、水彩、版画、工笔等手绘语言
+    keywords: [painting, oil, watercolor, ink, painterly]
+
+  - key: graphic_design
+    label: 平面设计
+    desc: 海报、插画风、扁平化、矢量、装饰
+    keywords: [graphic, flat, vector, poster, decorative]

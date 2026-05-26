@@ -1,0 +1,36 @@
+# solar_term — 二十四节气（完整 24 项）
+# Slot[17 复用]。中文专属
+# evidence: 2y §15 / 1e §2.3, §7
+
+groups:
+  spring:
+    - {key: lichun, label: 立春, season: spring, motif: [迎春花, 新芽, 春耕, 牛, 嫩柳], weather: 微暖, food: [春饼, 萝卜], palette: [嫩绿, 鹅黄, 浅粉], keywords_zh: [立春], keywords_en: [Beginning of Spring, Lichun]}
+    - {key: yushui, label: 雨水, season: spring, motif: [细雨, 湿润大地, 燕归, 嫩芽], weather: 春雨绵绵, food: [龙须饼], palette: [雨灰, 嫩绿], keywords_zh: [雨水], keywords_en: [Rain Water, Yushui]}
+    - {key: jingzhe, label: 惊蛰, season: spring, motif: [惊雷, 蛰虫醒, 桃花, 春雷], weather: 春雷, food: [梨], palette: [桃粉, 雷青], keywords_zh: [惊蛰], keywords_en: [Awakening of Insects, Jingzhe]}
+    - {key: chunfen, label: 春分, season: spring, motif: [燕子, 油菜花, 风筝, 立蛋], weather: 昼夜均分, food: [春菜], palette: [油菜黄, 春绿], keywords_zh: [春分], keywords_en: [Spring Equinox, Chunfen]}
+    - {key: qingming, label: 清明, season: spring, motif: [杨柳, 烟雨, 青团, 纸鸢], weather: 清明时节雨纷纷, food: [青团, 馓子], palette: [青绿, 烟雨灰], keywords_zh: [清明], keywords_en: [Pure Brightness, Qingming]}
+    - {key: guyu, label: 谷雨, season: spring, motif: [牡丹, 谷物初生, 雨水充沛, 茶芽], weather: 春雨润田, food: [香椿, 谷雨茶], palette: [牡丹粉, 谷绿], keywords_zh: [谷雨], keywords_en: [Grain Rain, Guyu]}
+
+  summer:
+    - {key: lixia, label: 立夏, season: summer, motif: [蝉鸣, 樱桃, 嫩竹, 蛙声], weather: 初夏微暑, food: [立夏蛋, 乌米饭], palette: [青绿, 樱桃红], keywords_zh: [立夏], keywords_en: [Beginning of Summer, Lixia]}
+    - {key: xiaoman, label: 小满, season: summer, motif: [麦穗, 蚕结茧, 黄熟初现], weather: 小满未满, food: [苦菜], palette: [麦黄, 草绿], keywords_zh: [小满], keywords_en: [Grain Buds, Xiaoman]}
+    - {key: mangzhong, label: 芒种, season: summer, motif: [稻田插秧, 麦收, 梅雨初临], weather: 梅雨季, food: [青梅], palette: [稻青, 梅黄], keywords_zh: [芒种], keywords_en: [Grain in Ear, Mangzhong]}
+    - {key: xiazhi, label: 夏至, season: summer, motif: [荷花, 长日, 蝉鸣最盛], weather: 一年中昼最长, food: [夏至面], palette: [荷粉, 荷叶绿], keywords_zh: [夏至], keywords_en: [Summer Solstice, Xiazhi]}
+    - {key: xiaoshu, label: 小暑, season: summer, motif: [萤火虫, 蟋蟀, 莲花满塘], weather: 渐入炎热, food: [伏面], palette: [日落金, 暮紫], keywords_zh: [小暑], keywords_en: [Minor Heat, Xiaoshu]}
+    - {key: dashu, label: 大暑, season: summer, motif: [烈日, 知了, 西瓜, 雷阵雨], weather: 一年最热, food: [西瓜, 凉茶], palette: [烈日金, 西瓜红], keywords_zh: [大暑], keywords_en: [Major Heat, Dashu]}
+
+  autumn:
+    - {key: liqiu, label: 立秋, season: autumn, motif: [秋叶初黄, 凉风, 桂花苗], weather: 暑去凉来, food: [贴秋膘], palette: [秋黄, 落叶橙], keywords_zh: [立秋], keywords_en: [Beginning of Autumn, Liqiu]}
+    - {key: chushu, label: 处暑, season: autumn, motif: [鹰祭鸟, 凉夜, 庄稼黄熟], weather: 暑气渐消, food: [龙眼], palette: [稻金, 暮蓝], keywords_zh: [处暑], keywords_en: [End of Heat, Chushu]}
+    - {key: bailu, label: 白露, season: autumn, motif: [露珠, 大雁南飞, 桂花], weather: 凉意渐起, food: [龙眼, 白露茶], palette: [露白, 桂金], keywords_zh: [白露], keywords_en: [White Dew, Bailu]}
+    - {key: qiufen, label: 秋分, season: autumn, motif: [丰收稻田, 秋月, 蟹肥], weather: 昼夜均分, food: [桂花糕, 蟹], palette: [稻黄, 月白], keywords_zh: [秋分], keywords_en: [Autumn Equinox, Qiufen]}
+    - {key: hanlu, label: 寒露, season: autumn, motif: [菊花, 鸿雁, 红枫初染], weather: 露水转寒, food: [菊花酒], palette: [菊金, 枫红], keywords_zh: [寒露], keywords_en: [Cold Dew, Hanlu]}
+    - {key: shuangjiang, label: 霜降, season: autumn, motif: [霜叶, 红柿, 寒霜], weather: 初霜, food: [柿子], palette: [霜白, 柿红], keywords_zh: [霜降], keywords_en: ["Frost's Descent", Shuangjiang]}
+
+  winter:
+    - {key: lidong, label: 立冬, season: winter, motif: [初雪苗头, 暖炉, 冬储], weather: 北风渐起, food: [饺子, 羊肉], palette: [冷蓝, 炉橙], keywords_zh: [立冬], keywords_en: [Beginning of Winter, Lidong]}
+    - {key: xiaoxue, label: 小雪, season: winter, motif: [初雪, 暖阳, 冬储菜], weather: 小雪飘飞, food: [腊肉], palette: [雪白, 暖灰], keywords_zh: [小雪], keywords_en: [Minor Snow, Xiaoxue]}
+    - {key: daxue, label: 大雪, season: winter, motif: [漫天大雪, 红梅, 屋顶积雪], weather: 大雪纷飞, food: [腊肠], palette: [雪白, 梅红], keywords_zh: [大雪], keywords_en: [Major Snow, Daxue]}
+    - {key: dongzhi, label: 冬至, season: winter, motif: [饺子, 汤圆, 一年最长夜], weather: 数九寒天, food: [饺子, 汤圆], palette: [深蓝, 暖橙], keywords_zh: [冬至], keywords_en: [Winter Solstice, Dongzhi]}
+    - {key: xiaohan, label: 小寒, season: winter, motif: [腊梅, 冰封, 红炉], weather: 寒气加剧, food: [腊八粥], palette: [冰青, 腊梅黄], keywords_zh: [小寒], keywords_en: [Minor Cold, Xiaohan]}
+    - {key: dahan, label: 大寒, season: winter, motif: [冰封河面, 大寒鸟, 屋檐冰柱], weather: 一年最冷, food: [年糕], palette: [冰蓝, 雪白], keywords_zh: [大寒], keywords_en: [Major Cold, Dahan]}

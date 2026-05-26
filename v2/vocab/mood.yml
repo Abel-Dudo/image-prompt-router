@@ -1,0 +1,24 @@
+# 氛围/情绪词库（20 项）
+# evidence: 2y §6 / 1a §8#9 / 1b/1c 高频形容词归纳
+
+options:
+  - {key: cinematic_dramatic, label: 电影感戏剧, desc: 高反差电影叙事感, keywords_en: [cinematic, dramatic, cinematic mood], compatible_lighting: [low_key, chiaroscuro, anamorphic_lens_flare]}
+  - {key: moody_melancholic, label: 阴郁忧伤, desc: 灰冷低饱和忧愁感, keywords_en: [moody, melancholic, somber atmosphere], compatible_lighting: [overcast_diffuse, low_key, blue_hour]}
+  - {key: ethereal_dreamlike, label: 空灵梦幻, desc: 朦胧漂浮超现实, keywords_en: [ethereal, dreamlike, otherworldly], compatible_lighting: [haze_atmosphere, magic_hour, god_rays]}
+  - {key: epic_grand, label: 史诗宏大, desc: 宏伟壮观的场景气场, keywords_en: [epic, grand, monumental], compatible_lighting: [god_rays, volumetric_lighting]}
+  - {key: cozy_warm, label: 温馨温暖, desc: 舒适温暖生活感, keywords_en: [cozy, warm, comfy atmosphere], compatible_lighting: [golden_hour, candle_torch]}
+  - {key: mysterious_eerie, label: 神秘诡异, desc: 暗黑悬疑感, keywords_en: [mysterious, eerie, uncanny], compatible_lighting: [low_key, side_light, haze_atmosphere]}
+  - {key: playful_whimsical, label: 俏皮异想, desc: 活泼童趣童话感, keywords_en: [playful, whimsical, fairytale mood], compatible_lighting: [high_key, butterfly_lighting, golden_hour]}
+  - {key: minimalist_serene, label: 极简宁静, desc: 简洁留白安宁, keywords_en: [minimalist, serene, tranquil minimal], compatible_lighting: [overcast_diffuse, studio_softbox, high_key]}
+  - {key: nostalgic_retro, label: 怀旧复古, desc: Y2K lo-fi 胶片复古, keywords_en: [nostalgic, retro, vintage mood], compatible_lighting: [lifted_shadows_overexposed, kodak_gold_200, cinestill_800t]}
+  - {key: energetic_dynamic, label: 活力动感, desc: 强动作运动感, keywords_en: [energetic, dynamic, kinetic], compatible_lighting: [neon_practical, midday_harsh_sun, anamorphic_lens_flare]}
+  - {key: romantic_soft, label: 浪漫柔美, desc: 婚纱柔焦玫瑰色, keywords_en: [romantic, soft, tender mood], compatible_lighting: [butterfly_lighting, clamshell_lighting, magic_hour]}
+  - {key: hopeful_uplifting, label: 希望昂扬, desc: 光明向上的情绪, keywords_en: [hopeful, uplifting, optimistic], compatible_lighting: [golden_hour, god_rays, high_key]}
+  - {key: dark_brooding, label: 黑暗压抑, desc: 沉重黑暗的氛围, keywords_en: [dark, brooding, grim atmosphere], compatible_lighting: [low_key, chiaroscuro, side_light]}
+  - {key: futuristic_optimistic, label: 乐观未来, desc: solarpunk 明亮科幻, keywords_en: [futuristic, optimistic, solarpunk mood], compatible_lighting: [god_rays, high_key, golden_hour]}
+  - {key: chill_lofi, label: 慵懒 lofi, desc: 放松慢节奏低保真感, keywords_en: [chill, lo-fi, laid-back mood], compatible_lighting: [overcast_diffuse, lifted_shadows_overexposed, kodak_gold_200]}
+  - {key: tense_thriller, label: 紧张惊悚, desc: 赛博朋克惊悚悬疑, keywords_en: [tense, thriller, suspenseful], compatible_lighting: [neon_practical, low_key, anamorphic_lens_flare]}
+  - {key: sublime_awe, label: 壮美震撼, desc: 让人屏息的崇高感, keywords_en: [sublime, awe-inspiring, breathtaking], compatible_lighting: [god_rays, volumetric_lighting, blue_hour]}
+  - {key: humorous_quirky, label: 幽默古怪, desc: 搞笑奇趣, keywords_en: [humorous, quirky, funny mood], compatible_lighting: [high_key, butterfly_lighting, midday_harsh_sun]}
+  - {key: tranquil_meditative, label: 静谧禅意, desc: 国风留白禅静, keywords_en: [tranquil, meditative, zen-like], compatible_lighting: [overcast_diffuse, haze_atmosphere, top_down_lighting]}
+  - {key: festive_celebratory, label: 喜庆节日, desc: 节庆欢腾热闹, keywords_en: [festive, celebratory, joyful festival], compatible_lighting: [neon_practical, candle_torch, golden_hour]}

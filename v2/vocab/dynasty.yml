@@ -1,0 +1,105 @@
+# dynasty — 中国朝代（中文专属）
+# Slot[16]。10 项（含 generic_ancient_chinese 兜底）
+# evidence: 2y §13 / 1e §1.3 / Seedream 论文 7.4
+
+options:
+  - key: tang_dynasty
+    label: 唐
+    period: "618-907"
+    representative_clothing: [唐制襦裙, 圆领袍, 披帛, 半臂]
+    architecture_style: [大明宫, 斗拱, 鸱尾, 朱柱]
+    painting_technique: [重彩工笔, 金碧山水, 青绿山水]
+    keywords_zh: [唐, 唐制, 大唐]
+    keywords_en: [Tang dynasty, Tang style hanfu, Tang style architecture]
+    palette: [朱红, 石绿, 金, 月白]
+
+  - key: song_dynasty
+    label: 宋
+    period: "960-1279"
+    representative_clothing: [褙子, 宋制汉服, 抹胸, 直裾]
+    architecture_style: [营造法式, 歇山顶, 白墙黛瓦, 飞檐]
+    painting_technique: [工笔, 院体画, 水墨写意, 浅绛山水]
+    keywords_zh: [宋, 宋制, 大宋]
+    keywords_en: [Song dynasty, Song style hanfu, Song architecture]
+    palette: [天青, 月白, 黛, 茶色]
+
+  - key: ming_dynasty
+    label: 明
+    period: "1368-1644"
+    representative_clothing: [明制汉服, 马面裙, 立领袄裙, 比甲]
+    architecture_style: [紫禁城, 重檐庑殿顶, 琉璃瓦, 红墙金瓦]
+    painting_technique: [文人画, 浙派, 吴门画派]
+    keywords_zh: [明, 明制]
+    keywords_en: [Ming dynasty, Ming style hanfu, Forbidden City era]
+    palette: [朱红, 琉璃黄, 石青, 墨黑]
+
+  - key: qing_dynasty
+    label: 清
+    period: "1644-1912"
+    representative_clothing: [旗装, 满族补服, 旗袍前身]
+    architecture_style: [皇家园林, 颐和园, 圆明园, 满族藏式融合]
+    painting_technique: [清宫廷画, 郎世宁中西融合, 扬州八怪]
+    keywords_zh: [清, 清宫, 大清]
+    keywords_en: [Qing dynasty, Qing court robe, Manchu style]
+    palette: [明黄, 石青, 朱红, 翡翠绿]
+
+  - key: republic_era
+    label: 民国
+    period: "1912-1949"
+    representative_clothing: [旗袍, 中山装, 学生装, 长衫]
+    architecture_style: [上海石库门, 老式洋楼, 弄堂, 老北京胡同]
+    painting_technique: [月份牌画, 海上画派, 林风眠中西融合]
+    keywords_zh: [民国, 民国风, 老上海]
+    keywords_en: [Republic of China era, qipao, old Shanghai]
+    palette: [复古暗红, 老照片棕, 月白]
+
+  - key: han_dynasty
+    label: 汉
+    period: "前202-公元220"
+    representative_clothing: [汉制曲裾, 直裾深衣, 襦裙]
+    architecture_style: [汉阙, 高台建筑, 简朴梁柱]
+    painting_technique: [汉画像石, 帛画, 漆画]
+    keywords_zh: [汉, 汉制, 大汉]
+    keywords_en: [Han dynasty, Han style hanfu, qujupao]
+    palette: [玄黑, 朱砂, 土黄]
+
+  - key: three_kingdoms
+    label: 三国
+    period: "220-280"
+    representative_clothing: [魏晋衣冠, 宽袍大袖, 帻巾]
+    architecture_style: [魏晋楼阁, 木构院落]
+    painting_technique: [魏晋人物画, 顾恺之传统]
+    keywords_zh: [三国, 魏晋, 汉末]
+    keywords_en: [Three Kingdoms period, Wei-Jin style robes]
+    palette: [青灰, 朱红, 土黄]
+
+  - key: qin_dynasty
+    label: 秦
+    period: "前221-前207"
+    representative_clothing: [秦军铠甲, 玄端深衣]
+    architecture_style: [阿房宫想象图, 长城秦关]
+    painting_technique: [兵马俑写实, 秦汉过渡]
+    keywords_zh: [秦, 大秦, 秦朝]
+    keywords_en: [Qin dynasty, Terracotta army era, First Emperor]
+    palette: [玄黑, 暗红, 青铜色]
+
+  - key: yuan_dynasty
+    label: 元
+    period: "1271-1368"
+    representative_clothing: [蒙元质孙服, 辫线袄, 罟罟冠]
+    architecture_style: [大都, 蒙汉融合, 喇嘛塔]
+    painting_technique: [元四家, 文人山水, 赵孟頫]
+    keywords_zh: [元, 蒙元]
+    keywords_en: [Yuan dynasty, Mongol-Yuan style]
+    palette: [深蓝, 银白, 朱红]
+
+  - key: generic_ancient_chinese
+    label: 通用古风（兜底）
+    period: "古代不限"
+    representative_clothing: [汉服, 古装]
+    architecture_style: [古典中式建筑]
+    painting_technique: [工笔, 水墨]
+    keywords_zh: [古风, 古代, 中式古装]
+    keywords_en: [generic ancient Chinese, classical Chinese style]
+    palette: [朱红, 墨黑, 月白]
+    note: "用户未指定朝代时回落到此项；建议主动追问朝代以提升精度"

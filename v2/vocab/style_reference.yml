@@ -1,0 +1,38 @@
+# style_reference — 艺术家 / 导演 / 摄影师参考
+# Slot[21]。两组：在世摄影师/导演（默认推荐）+ 历史画师（仅 explicit 启用）
+# trait_en 优先，explicit_en 仅在用户明确同意时使用
+# evidence: 2y §10 / 1c §3.2 / 1b §3
+
+groups:
+
+  living_photographers_directors:
+    - {key: rinko_kawauchi, label: Rinko Kawauchi 风, trait_en: "ethereal everyday photography, soft natural light, intimate composition, pastel mood", explicit_en: "in the style of Rinko Kawauchi", compatible_task_types: [portrait_photo, scene_concept]}
+    - {key: wes_anderson_director, label: Wes Anderson 风, trait_en: "symmetrical composition, candy pastel palette, retro saturated, deadpan framing", explicit_en: "in the style of Wes Anderson", compatible_task_types: [portrait_photo, scene_concept, social_cover]}
+    - {key: ridley_scott_director, label: Ridley Scott 风, trait_en: "industrial epic atmosphere, smoky god rays, dramatic backlight, hero silhouette", explicit_en: "in the style of Ridley Scott", compatible_task_types: [scene_concept]}
+    - {key: herb_ritts, label: Herb Ritts 风, trait_en: "monochrome high-contrast portrait, sculptural lighting, beach studio backdrop", explicit_en: "in the style of Herb Ritts", compatible_task_types: [portrait_photo]}
+    - {key: national_geographic_house_style, label: National Geographic 摄影, trait_en: "national geographic style, natural light wildlife photography, ethnographic candid, deep documentary", explicit_en: "national geographic photograph", compatible_task_types: [portrait_photo, scene_concept]}
+    - {key: nick_nichols_wildlife, label: Nick Nichols 野生, trait_en: "wildlife photograph, low-angle animal hero shot, dramatic golden hour", explicit_en: "by Nick Nichols", compatible_task_types: [scene_concept]}
+    - {key: steve_mccurry, label: Steve McCurry 风, trait_en: "vivid color portrait, ethnographic environmental portrait, deep eye contact", explicit_en: "in the style of Steve McCurry", compatible_task_types: [portrait_photo]}
+    - {key: dan_winters, label: Dan Winters 风, trait_en: "moody editorial portrait, golden hour rim, painterly skin texture", explicit_en: "by Dan Winters", compatible_task_types: [portrait_photo]}
+    - {key: russell_james, label: Russell James 风, trait_en: "warm fashion portrait, sun-kissed skin tones, beach lifestyle", explicit_en: "by Russell James", compatible_task_types: [portrait_photo]}
+    - {key: tim_walker, label: Tim Walker 风, trait_en: "whimsical fairy-tale fashion editorial, oversized props, dreamlike set design", explicit_en: "in the style of Tim Walker", compatible_task_types: [portrait_photo, scene_concept]}
+    - {key: annie_leibovitz, label: Annie Leibovitz 风, trait_en: "cinematic celebrity portrait, theatrical lighting, narrative pose", explicit_en: "in the style of Annie Leibovitz", compatible_task_types: [portrait_photo]}
+    - {key: gregory_crewdson, label: Gregory Crewdson 风, trait_en: "suburban cinematic tableau, dusk lighting, narrative still, large-format detail", explicit_en: "in the style of Gregory Crewdson", compatible_task_types: [scene_concept]}
+
+  legacy_artists_explicit:
+    - key: epic_fantasy_oil
+      label: Epic Fantasy Oil（原 Greg Rutkowski）
+      trait_en: "epic fantasy oil painting, dramatic chiaroscuro, heroic composition, painterly armor and dragons"
+      explicit_en: "by Greg Rutkowski"
+      ethics_warning: "explicit tag may infringe living artist; prefer trait_en"
+      compatible_task_types: [character_design, illustration_general, scene_concept]
+      compatible_models: [sdxl_pony, midjourney_v7, sd_3.5_large]
+      blocked_models: [flux2_pro]
+
+    - {key: alphonse_mucha, label: Alphonse Mucha 风（公版）, trait_en: "art nouveau decorative panel, ornamental floral linework, gilded halo, long-haired female figure", explicit_en: "by Alphonse Mucha", compatible_task_types: [illustration_general, poster_typography]}
+    - {key: wlop_chinese_illustrator, label: WLOP 风, trait_en: "ethereal Chinese fantasy illustration, soft painterly skin, glowing rim, ink-wash background", explicit_en: "in the style of WLOP", ethics_warning: "explicit tag may infringe living artist", blocked_models: [flux2_pro]}
+    - {key: craig_mullins, label: Craig Mullins 风, trait_en: "loose painterly concept art, atmospheric perspective, big-shape value structure", explicit_en: "by Craig Mullins", ethics_warning: "explicit tag of living artist", blocked_models: [flux2_pro]}
+    - {key: moebius_jean_giraud, label: Moebius / Jean Giraud, trait_en: "moebius ligne claire comic art, fine outline, flat watercolor, surreal sci-fi geometry", explicit_en: "in the style of Moebius"}
+    - {key: syd_mead_concept, label: Syd Mead 风, trait_en: "syd mead retro-future concept design, polished industrial vehicles, glossy chrome optimism", explicit_en: "by Syd Mead"}
+    - {key: h_r_giger, label: H.R. Giger 风, trait_en: "biomechanical horror, organic mechanical fusion, monochrome metallic flesh", explicit_en: "in the style of H.R. Giger"}
+    - {key: hiroshige_japanese, label: Hiroshige 浮世绘, trait_en: "ukiyo-e woodblock print, flat decorative landscape, traditional Japanese palette", explicit_en: "by Utagawa Hiroshige"}

@@ -1,0 +1,76 @@
+# negative_prompt — 业界标准负面词，按 8 场景分组
+# Slot[18]，仅 SD/SDXL/Pony/Niji/SD3.5/Recraft/Seedream/Kling 支持
+# Flux 2 / DALL·E 3 / GPT-Image 不支持；MJ 用 --no 替代
+# evidence: 2y §11 / 1a §4 / 1b §7.3 / 1c §3.6
+
+groups:
+
+  anatomy:
+    - {key: bad_anatomy, keywords_en: [bad anatomy], applies_to: [portrait_photo, character_design, anime_artwork]}
+    - {key: bad_hands, keywords_en: [bad hands, poorly drawn hands], applies_to: [portrait_photo, character_design, anime_artwork]}
+    - {key: missing_fingers, keywords_en: [missing fingers], applies_to: [portrait_photo, character_design, anime_artwork]}
+    - {key: extra_digit, keywords_en: [extra digit, extra fingers], applies_to: [portrait_photo, character_design, anime_artwork]}
+    - {key: fewer_digits, keywords_en: [fewer digits], applies_to: [portrait_photo, character_design, anime_artwork]}
+    - {key: fused_fingers, keywords_en: [fused fingers], applies_to: [portrait_photo, character_design, anime_artwork]}
+    - {key: mutated_hands, keywords_en: [mutated hands and fingers], applies_to: [portrait_photo, character_design]}
+    - {key: malformed_limbs, keywords_en: [malformed limbs], applies_to: [portrait_photo, character_design]}
+    - {key: extra_limbs, keywords_en: [extra arms, extra legs, extra limbs], applies_to: [portrait_photo, character_design]}
+    - {key: deformed_face, keywords_en: [deformed face, poorly drawn face], applies_to: [portrait_photo]}
+    - {key: asymmetric_eyes, keywords_en: [asymmetric eyes], applies_to: [portrait_photo, anime_artwork]}
+    - {key: cloned_face, keywords_en: [cloned face], applies_to: [portrait_photo]}
+    - {key: gross_proportions, keywords_en: [gross proportions, disfigured], applies_to: [portrait_photo, character_design]}
+
+  quality:
+    - {key: lowres, keywords_en: [lowres, low resolution], applies_to: [all]}
+    - {key: low_quality, keywords_en: [low quality, normal quality], applies_to: [all]}
+    - {key: worst_quality, keywords_en: [worst quality], applies_to: [all]}
+    - {key: blurry, keywords_en: [blurry, blur], applies_to: [all]}
+    - {key: jpeg_artifacts, keywords_en: [jpeg artifacts], applies_to: [all]}
+    - {key: out_of_focus, keywords_en: [out of focus], applies_to: [photorealistic, portrait_photo]}
+    - {key: pixelated, keywords_en: [pixelated, aliased], applies_to: [all]}
+
+  frame_marks:
+    - {key: watermark, keywords_en: [watermark], applies_to: [all]}
+    - {key: signature, keywords_en: [signature], applies_to: [all]}
+    - {key: text, keywords_en: [text, captions], applies_to: [photorealistic, anime_artwork, illustration_general]}
+    - {key: username, keywords_en: [username], applies_to: [all]}
+    - {key: cropped, keywords_en: [cropped], applies_to: [all]}
+    - {key: body_out_of_frame, keywords_en: [body out of frame, out of frame], applies_to: [portrait_photo, character_design]}
+
+  portrait:
+    - {key: plastic_skin, keywords_en: [plastic skin], applies_to: [portrait_photo]}
+    - {key: doll_like, keywords_en: [doll-like, doll face], applies_to: [portrait_photo]}
+    - {key: oversaturated_skin, keywords_en: [oversaturated skin, overprocessed skin], applies_to: [portrait_photo]}
+    - {key: ugly_face, keywords_en: [ugly face], applies_to: [portrait_photo]}
+    - {key: distorted_face, keywords_en: [distorted face], applies_to: [portrait_photo]}
+
+  ancient_chinese:
+    - {key: modern_elements, keywords_en: [modern elements, contemporary objects], applies_to: [ancient_chinese_character, traditional_chinese_architecture, chinese_traditional], keywords_zh: [现代元素]}
+    - {key: modern_clothing, keywords_en: [modern clothing, contemporary outfit], applies_to: [ancient_chinese_character, chinese_traditional]}
+    - {key: smartphone, keywords_en: [smartphone, mobile phone], applies_to: [ancient_chinese_character, traditional_chinese_architecture]}
+    - {key: wristwatch, keywords_en: [wristwatch, modern watch], applies_to: [ancient_chinese_character]}
+    - {key: sneakers, keywords_en: [sneakers, modern shoes], applies_to: [ancient_chinese_character]}
+    - {key: modern_buildings, keywords_en: [modern buildings, skyscrapers, glass towers], applies_to: [traditional_chinese_architecture, chinese_traditional]}
+
+  poster_design:
+    - {key: moodboard, keywords_en: [moodboard], applies_to: [poster_typography]}
+    - {key: presentation_board, keywords_en: [presentation board], applies_to: [poster_typography]}
+    - {key: mockup, keywords_en: [mockup, mock-up display], applies_to: [poster_typography, ui_screenshot]}
+    - {key: sample_labels, keywords_en: [sample labels, lorem ipsum], applies_to: [poster_typography, ui_screenshot, infographic]}
+    - {key: captions, keywords_en: [captions, photo caption], applies_to: [poster_typography]}
+    - {key: process_sheet, keywords_en: [process sheet, design process board], applies_to: [poster_typography]}
+    - {key: gibberish_text, keywords_en: [gibberish text, nonsense letters], applies_to: [poster_typography, ui_screenshot, infographic, logo_brand]}
+    - {key: unreadable_letters, keywords_en: [unreadable letters, malformed typography], applies_to: [poster_typography, ui_screenshot, infographic, logo_brand]}
+
+  photorealistic:
+    - {key: illustration, keywords_en: [illustration, drawing, art], applies_to: [photorealistic, portrait_photo, product_shot]}
+    - {key: painting, keywords_en: [painting, painterly], applies_to: [photorealistic, portrait_photo]}
+    - {key: cartoon, keywords_en: [cartoon], applies_to: [photorealistic, portrait_photo]}
+    - {key: anime, keywords_en: [anime, manga], applies_to: [photorealistic, portrait_photo]}
+    - {key: 3d_render, keywords_en: [3d render, render], applies_to: [photorealistic, portrait_photo]}
+    - {key: cgi, keywords_en: [CGI, computer generated], applies_to: [photorealistic]}
+
+  embeddings:
+    - {key: easynegative, keywords_en: [EasyNegative], applies_to: [sdxl_pony, sd_3.5_large], desc: "SDXL textual inversion embedding"}
+    - {key: baddream, keywords_en: [BadDream], applies_to: [sdxl_pony], desc: "SDXL embedding"}
+    - {key: unrealisticdream, keywords_en: [UnrealisticDream], applies_to: [sdxl_pony], desc: "SDXL embedding"}

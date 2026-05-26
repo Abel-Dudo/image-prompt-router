@@ -1,0 +1,46 @@
+# text_in_image — 图中文字渲染要求
+# evidence: 1d-supp gpt-image §文字渲染 / 1e §1.1 / 2x §1
+
+options:
+  - key: no_text
+    label: 无文字
+    desc: 不需要图中渲染文字
+    keywords_en: [no text, text-free]
+
+  - key: english_short
+    label: 英文短词 / 短语
+    desc: 1-3 个单词，logo / 标语 / 路牌
+    recommended_models: [ideogram_v3, gpt-image-2, flux2_pro, recraft_v4]
+    syntax_hint: '在 prompt 里用双引号: "OPEN 24 HOURS"'
+    keywords_en: [short English text, single word, slogan]
+
+  - key: english_long
+    label: 英文长段落
+    desc: 海报副标题 / 报刊正文 / 多行段落
+    recommended_models: [recraft_v4, gpt-image-2, flux2_pro]
+    keywords_en: [long English text paragraph, article body]
+
+  - key: chinese_short
+    label: 中文短词
+    desc: 一两个汉字、招牌、节庆主题字
+    recommended_models: [seedream_4.5, kolors, gpt-image-2, nano_banana_2]
+    syntax_hint: '在 prompt 里写："灯笼上写"福"字"'
+    keywords_zh: [中文短词]
+
+  - key: chinese_long_poster
+    label: 中文长海报排版
+    desc: 主标题 + 副标题 + 小字三层；节庆海报必备
+    recommended_models: [seedream_4.5, kolors]
+    keywords_zh: [中文长海报, 三层排版]
+
+  - key: multilingual_mixed
+    label: 多语言混排
+    desc: 中英 / 中日韩并排
+    recommended_models: [gpt-image-2, seedream_4.5, nano_banana_2]
+    keywords_en: [multilingual text mix, CJK with English]
+
+  - key: vector_logo_text
+    label: 矢量 / Logo 文字
+    desc: 字标 / Logo / 徽章中的字符
+    recommended_models: [recraft_v4, ideogram_v3]
+    keywords_en: [vector logo text, wordmark, brand lettering]

@@ -1,0 +1,102 @@
+# subject_detail — 题材的具体细分 (v2)
+# Slot[5]，按 subject_type 分组
+# evidence: 2y §2 / 1e §2.1 / 1c §3.2
+
+groups:
+
+  portrait:
+    - {key: realistic_person, label: 真实人物肖像, desc: 写真级真人, keywords_en: [realistic person, portrait photo]}
+    - {key: cyber_warrior, label: 赛博武士 / 未来战士, desc: 机甲、战术装、霓虹氛围, keywords_en: [cyberpunk warrior, futuristic soldier, mecha pilot]}
+    - {key: ai_avatar, label: AI / 数字人形象, desc: 半透明、数据感、未来风, keywords_en: [AI avatar, digital human, holographic figure]}
+    - {key: fantasy_character, label: 奇幻角色, desc: 法师、精灵、龙裔、剑士, keywords_en: [fantasy character, mage, elf, knight]}
+    - {key: anime_character, label: 动漫角色, desc: 二次元、JK、京阿尼风, keywords_en: [anime character, anime girl, anime boy]}
+    - {key: ethnic_portrait, label: 民族 / 复古肖像, desc: 传统服饰、复古胶片肖像, keywords_en: [ethnic portrait, traditional dress, vintage portrait]}
+    - {key: child_portrait, label: 儿童肖像, desc: 自然温暖童趣, keywords_en: [child portrait, candid kid, playful child]}
+    - {key: celebrity_likeness, label: 名人 / 风格人物 (慎用), desc: 借鉴某位演员/导演的视觉气质, keywords_en: [celebrity-inspired, recognizable character look], ethics_warning: "explicit name may infringe likeness rights"}
+    - {key: headshot_corporate, label: 商务正装头像, desc: LinkedIn / 公司头像, keywords_en: [corporate headshot, business portrait]}
+    - {key: lifestyle_candid, label: 生活抓拍, desc: 派对、Y2K disposable camera、直闪, keywords_en: [lifestyle candid, disposable camera, party snapshot]}
+    - {key: couple_group, label: 情侣 / 集体合影, desc: 双人、家庭、朋友群像, keywords_en: [couple portrait, group photo]}
+    - {key: ancient_chinese_character, label: 中国古风人物, desc: 汉服 / 古装人物，需指定朝代, keywords_en: [ancient Chinese character, hanfu figure], default_dynasty: tang_dynasty, keywords_zh: [古风人物, 汉服人物, 古装]}
+
+  scene:
+    - {key: cyberpunk_city, label: 赛博朋克霓虹都市, desc: 雨夜霓虹反光, keywords_en: [cyberpunk city, neon rain, dense metropolis]}
+    - {key: futuristic_minimal, label: 极简未来乌托邦, desc: 白色几何空旷, keywords_en: [futuristic minimal, utopian white architecture]}
+    - {key: post_apocalyptic, label: 后启示录废土, desc: 沙漠废墟生锈, keywords_en: [post-apocalyptic, wasteland, rusted ruins]}
+    - {key: space_station, label: 太空站 / 月球基地, desc: 失重星空, keywords_en: [space station, lunar base, zero gravity]}
+    - {key: data_space, label: 数据空间 / 赛博虚境, desc: 几何粒子、网格、抽象数字宇宙, keywords_en: [data space, cyberspace, particle grid]}
+    - {key: natural_landscape, label: 自然风景, desc: 山川湖泊森林晨雾, keywords_en: [natural landscape, mountains, forest, mist]}
+    - {key: ancient_orient, label: 东方古典场景, desc: 山水园林长安江南, keywords_en: [ancient orient, Chinese landscape], default_dynasty: tang_dynasty}
+    - {key: cozy_interior, label: 温馨室内, desc: 咖啡馆书房起居室, keywords_en: [cozy interior, warm cafe, reading nook]}
+    - {key: modern_city_streetscape, label: 现代城市街拍, desc: 35mm 街拍, keywords_en: [modern city streetscape, urban candid]}
+    - {key: interior_modern_minimal, label: 现代极简室内, desc: 北欧风、莫兰迪、原木+留白, keywords_en: [modern minimal interior, scandinavian]}
+    - {key: fantasy_landscape, label: 奇幻风景, desc: 浮空岛、巨树、龙之峡谷, keywords_en: [fantasy landscape, floating islands]}
+    - {key: underwater_scene, label: 水下场景, desc: 珊瑚礁、深海、光柱穿透水面, keywords_en: [underwater scene, coral reef]}
+    - {key: weather_dramatic, label: 戏剧性天气, desc: 雷暴、浓雾、雪暴, keywords_en: [dramatic weather, thunderstorm, blizzard]}
+
+  product:
+    - {key: tech_concept, label: 科技概念产品, desc: 未来硬件悬浮发光, keywords_en: [tech concept, futuristic hardware]}
+    - {key: minimal_product, label: 极简商品视觉, desc: 单色背景商业摄影感, keywords_en: [minimal product shot, commercial pack shot]}
+    - {key: liquid_object, label: 液态 / 材质张力物件, desc: 流体玻璃镜面果冻, keywords_en: [liquid object, glassy material]}
+    - {key: still_life, label: 静物组合, desc: 油画感静物自然光, keywords_en: [still life, painterly arrangement]}
+    - {key: industrial_design, label: 工业设计渲染图, desc: 机械结构技术爆炸图, keywords_en: [industrial design render, exploded view]}
+    - {key: ecommerce_main_image, label: 电商主图, desc: 1:1 纯白底, keywords_en: [ecommerce main image, white seamless backdrop]}
+    - {key: food_photography, label: 商业美食摄影, desc: 顶光蒸汽油光纹理, keywords_en: [food photography, DSLR food shot, gourmet]}
+    - {key: cosmetics_skincare, label: 美妆 / 护肤, desc: 洁净光奶油色玻璃瓶反光, keywords_en: [cosmetics shot, skincare bottle]}
+    - {key: fashion_flatlay, label: 服饰平铺, desc: 顶视 knolling 排列, keywords_en: [fashion flatlay, knolling layout]}
+
+  concept:
+    - {key: movie_poster, label: 电影海报感, desc: 多元素合成戏剧性构图, keywords_en: [movie poster style, key art composite]}
+    - {key: surreal_collage, label: 超现实拼贴, desc: 错位漂浮梦境感, keywords_en: [surreal collage, dreamlike]}
+    - {key: cover_art, label: 唱片 / 杂志封面, desc: 标志性高识别度留白, keywords_en: [cover art, album sleeve, magazine cover]}
+    - {key: editorial_illust, label: 编辑插画, desc: 报纸杂志栏目插图风, keywords_en: [editorial illustration, op-ed art]}
+    - {key: storyboard_frame, label: 电影分镜帧, desc: 单帧叙事电影语言, keywords_en: [storyboard frame, single film still]}
+
+  abstract:
+    - {key: geometric_pattern, label: 几何图形, desc: 等距对称循环矢量, keywords_en: [geometric pattern, isometric, vector tile]}
+    - {key: particle_flow, label: 粒子流 / 数据流, desc: 光丝粒子云动态轨迹, keywords_en: [particle flow, light streaks]}
+    - {key: organic_texture, label: 有机纹理, desc: 流体菌丝生物膜, keywords_en: [organic texture, mycelium]}
+    - {key: typographic, label: 字形 / 排版艺术, desc: 大字+视觉海报感, keywords_en: [typographic art, big letterform]}
+    - {key: glitch_art, label: 故障艺术, desc: 像素错位扫描线 CRT, keywords_en: [glitch art, datamosh, CRT scanlines]}
+    - {key: data_visualization, label: 数据可视化, desc: 节点图热力图图谱, keywords_en: [data visualization, network graph]}
+
+  poster:
+    - {key: festival_poster, label: 节庆海报, desc: 春节/中秋/国庆等中文节庆海报, keywords_en: [festival poster, holiday key visual], default_holiday: chunjie_spring_festival}
+    - {key: solar_term_series_poster, label: 二十四节气海报, desc: 节气主题, keywords_en: [solar term poster series, seasonal Chinese poster]}
+    - {key: typography_dominant_poster, label: 字体主导海报, desc: 标题字成为视觉主体, keywords_en: [typography-driven poster]}
+    - {key: minimalist_swiss_poster, label: 极简瑞士派海报, desc: 网格 Helvetica 留白, keywords_en: [swiss minimalist poster]}
+    - {key: brutalist_poster, label: 新粗野主义海报, desc: 大字硬边单色高对比, keywords_en: [brutalist poster, raw web brutalism]}
+
+  ui_screenshot:
+    - {key: mobile_app_ui, label: 移动 App UI, desc: 9:16 手机界面, keywords_en: [mobile app UI, iOS interface, Android material UI]}
+    - {key: web_dashboard, label: 网页 dashboard, desc: 16:9 数据卡+图表, keywords_en: [web dashboard, admin panel, analytics UI]}
+    - {key: car_hud_ui, label: 车机 / 仪表盘 UI, desc: 21:9 长条形 HUD, keywords_en: [car HUD, automotive infotainment UI]}
+    - {key: smartwatch_ui, label: 智能手表 UI, desc: 1:1 圆/方形表盘, keywords_en: [smartwatch UI, watch face]}
+    - {key: liquid_glass_ui, label: Liquid Glass 玻璃拟态 UI, desc: 半透明模糊背景彩色渐变, keywords_en: [liquid glass UI, glassmorphism interface]}
+
+  logo_brand:
+    - {key: vector_wordmark, label: 矢量字标, desc: 纯文字 logo, keywords_en: [vector wordmark, type-only logo]}
+    - {key: emblem_badge, label: 徽章式 logo, desc: 圆形/盾形外框, keywords_en: [emblem logo, badge mark]}
+    - {key: monogram_initials, label: 字母组合, desc: 2-3 字母交叠, keywords_en: [monogram logo, initials mark]}
+    - {key: pictorial_mascot, label: 吉祥物式 logo, desc: 拟人化角色+字标, keywords_en: [mascot logo, character brand mark]}
+    - {key: abstract_symbol, label: 抽象图形 logo, desc: 几何抽象符号, keywords_en: [abstract logo symbol, geometric mark]}
+
+  infographic:
+    - {key: process_flow_diagram, label: 流程图, desc: 步骤+箭头连接, keywords_en: [process flow diagram, step-by-step infographic]}
+    - {key: comparison_chart, label: 对比图, desc: 双栏对照 A vs B, keywords_en: [comparison chart, A vs B infographic]}
+    - {key: knowledge_explainer, label: 知识科普图, desc: 文字+图标+解剖图, keywords_en: [knowledge explainer, science infographic]}
+    - {key: statistical_chart, label: 统计图, desc: 柱状/饼图/折线, keywords_en: [statistical infographic, bar chart]}
+    - {key: timeline_history, label: 时间线, desc: 历史事件、产品演进, keywords_en: [timeline infographic]}
+
+  architecture_spaces:
+    - {key: residential_exterior, label: 住宅外观, desc: 别墅、公寓、自然光, keywords_en: [residential exterior, villa archviz]}
+    - {key: commercial_building, label: 商业建筑, desc: 写字楼、商场, keywords_en: [commercial building, office tower archviz]}
+    - {key: interior_archviz, label: 室内建筑可视化, desc: 客厅/卧室/厨房效果图, keywords_en: [interior archviz, room rendering]}
+    - {key: urban_planning, label: 城市规划, desc: 鸟瞰、街区、公共空间, keywords_en: [urban planning, masterplan birds-eye]}
+    - {key: traditional_chinese_architecture, label: 中国传统建筑, desc: 故宫/徽派/江南水乡/苏州园林, keywords_en: [traditional Chinese architecture, Hui-style, Jiangnan], default_dynasty: ming_dynasty}
+
+  illustration_general:
+    - {key: childrens_book, label: 儿童绘本, desc: 温暖圆润平涂+纹理, keywords_en: [children's book illustration]}
+    - {key: editorial_news_illust, label: 新闻 / 社论插画, desc: 报纸杂志栏目插图风, keywords_en: [editorial news illustration]}
+    - {key: greeting_card, label: 贺卡 / 祝福卡, desc: 节庆主题柔和配色, keywords_en: [greeting card art, holiday illustration]}
+    - {key: technical_diagram_illust, label: 技术解剖图, desc: 切面图爆炸图, keywords_en: [technical illustration, cutaway diagram]}
+    - {key: food_illustration, label: 美食插画, desc: 食物拟人/食材科普, keywords_en: [food illustration, culinary art]}
